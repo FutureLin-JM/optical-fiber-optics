@@ -1012,124 +1012,163 @@ a.btn{text-decoration:none}
  "v": 1,
  "kind": "review",
  "id": "fiber-optics-2k7q",
- "title": "光纤光学 · 考前 4 天（第一版）",
- "made": "2026-11-29 23:05",
+ "title": "光纤光学 · 全套速成（11 节）",
+ "made": "2026-11-29 23:20",
  "exam": {
   "when": "2026-12-03 上午",
   "form": "半开卷 · 一页 A4 · 计算器",
   "said": "12月3号上午考，半开卷一页资料（单面），可带计算器，目标65+，每天2小时，零基础，安卓手机"
  },
  "notes": [
-  "凭哪些材料做的：三套真题（23/24/25 下半年，各 3 页）全读；《光纤光学》复习.pptx 19 页全读；课件 27 份已转 pptx，读了 3.x/4.1/5.x/6.x/八章的要点页。",
-  "还没读的：15 道习题照片（题号 2.2–6.19）还没逐题读；这一版没有收习题原题。",
-  "没核过的：一页 A4 里「真题数值演示」几个数是自己算的；课件里的公式是图片，字体缺失渲染重叠，A4 的公式按课件定义和通用写法整理。",
-  "卷头冲突：三套真题都写「闭卷」，学生说这次半开卷一页——按学生说的做，进考场前再和老师确认一次。"
+  "凭哪些材料做的：三套真题（23/24/25 下半年，各 3 页）全读；《光纤光学》复习.pptx 19 页全读；课件 27 份的要点页读了 3.x / 4.1 / 5.x / 6.x / 第八章。",
+  "结构：11 节速成讲按章节排（1 结构参数 → 2 射线 → 3 波导方程 → 4 模式 → 5 渐变 → 6 损耗 → 7 色散 → 8 自聚焦 → 9 耦合器光栅 → 10 隔离器 EDFA → 11 PCF），每节配「例题 / 真题 / 你来做」和若干道配套题。",
+  "真题里的简答题，在速成阶段先改成判断题、选择题；完整简答仍留在「刷题」里当大题练。",
+  "还没读的：15 道习题照片（2.2–6.19）没进这一版。",
+  "没核过的：一页 A4 里「真题数值演示」是自己算的；课件公式是图片、字体缺失，公式按课件定义整理。",
+  "卷头冲突：三套真题都写「闭卷」，学生说这次半开卷一页——按学生说的做，进场前再确认。"
  ],
  "today": [
   {
-   "text": "看速成讲：第 1、2 节（约 15 分钟）；第 3、4 节等做完 q1–q4 再看",
+   "text": "按顺序看速成讲：从第 1 节开始，一节 6–9 分钟",
    "go": "lesson"
   },
   {
-   "text": "做题：q1–q4 共 4 道（约 40 分钟）",
+   "text": "看完一节，做这一节的配套题（刷题里按顺序排好了）",
    "go": "quiz"
   },
   {
-   "text": "把一页 A4 从头读一遍，读不懂的圈出来发我（20 分钟）",
-   "go": "open:x1"
+   "text": "错题本里到期的拿出来重做",
+   "go": "miss"
   },
   {
-   "text": "睡前抽背：7 条简答模板各说一遍",
-   "go": "recite"
+   "text": "一页 A4：考前打印，带进考场",
+   "go": "open:x1"
   }
  ],
  "topics": [
   {
    "id": "t1",
-   "name": "基本量：Δ、NA、V、U、W、模式数、单模条件",
-   "form": "填空 · 计算",
+   "name": "光纤结构与参数：Δ、NA、g 分布、制备、窗口",
+   "form": "填空 · 单选 · 计算",
    "from": "明确",
-   "count": "三套卷都考：填空 4/5/6（三套都有）+ 三套综合题第 1 题都要先算 NA、V",
+   "count": "三套卷都考：填空 2/4/7、单选 1；综合题第 1 题都要先算 NA",
    "basis": [
     {
      "file": "25下半年光纤光学真题-1.jpg",
      "page": 1,
-     "note": "填空 4、5、6"
+     "note": "填空 2、4、7；单选 1"
     },
     {
      "file": "23下半年光纤光学真题-1(原卷).jpeg",
      "page": 1,
-     "note": "填空 4、5、6"
-    },
-    {
-     "file": "23下半年光纤光学真题-3(原卷).jpeg",
-     "page": 3,
-     "note": "综合 1：NA、模式数、单模半径"
+     "note": "填空 1、4"
     }
    ]
   },
   {
    "id": "t2",
-   "name": "模式与截止：三次分离、贝塞尔/汉克尔、截止条件、LP 模、简并、亮斑",
-   "form": "简答 · 单选 · 填空",
+   "name": "射线光学：程函方程、射线方程、两个不变量",
+   "form": "填空 · 判断 · 简答",
    "from": "明确",
-   "count": "三套卷都考：简答 1、2（25、24）；23 年简答 1、2；单选各 1–2 题；填空 3",
+   "count": "三套卷都考：填空 5（第一不变量，三套都有）；23 简答 3（射线方程）",
    "basis": [
     {
-     "file": "25下半年光纤光学真题-2.jpg",
-     "page": 2,
-     "note": "简答 1、2"
-    },
-    {
-     "file": "24下半年光纤光学真题-2.jpg",
-     "page": 2,
-     "note": "简答 1、2"
+     "file": "25下半年光纤光学真题-1.jpg",
+     "page": 1,
+     "note": "填空 5"
     },
     {
      "file": "23下半年光纤光学真题-2(原卷).jpeg",
      "page": 2,
-     "note": "简答 1、2"
+     "note": "简答 3"
     }
    ]
   },
   {
    "id": "t3",
-   "name": "损耗：dB/km、损耗组成、理论极限、三种测量、OTDR",
-   "form": "填空 · 计算",
+   "name": "波导场方程：三次分离、贝塞尔/汉克尔、模式分类",
+   "form": "简答 · 单选 · 填空",
    "from": "明确",
-   "count": "三套卷都考：23 填空 7/11/15；24 填空 10；25 填空 10 + 综合 2（OTDR）；24 综合 2（OTDR）",
+   "count": "三套卷都考：简答 1（25、24）、单选 2/3、填空 8；23 简答 2",
    "basis": [
     {
-     "file": "25下半年光纤光学真题-3.jpg",
-     "page": 3,
-     "note": "综合 2：OTDR 两问"
+     "file": "25下半年光纤光学真题-2.jpg",
+     "page": 2,
+     "note": "简答 1"
     },
     {
-     "file": "24下半年光纤光学真题-3.jpg",
-     "page": 3,
-     "note": "综合 2：OTDR 分段"
-    },
-    {
-     "file": "23下半年光纤光学真题-1(原卷).jpeg",
-     "page": 1,
-     "note": "填空 7、11、15"
+     "file": "24下半年光纤光学真题-2.jpg",
+     "page": 2,
+     "note": "简答 1"
     }
    ]
   },
   {
    "id": "t4",
-   "name": "色散：定义与单位、三种色散、正常/反常、脉冲展宽",
+   "name": "模式、截止与 LP 模：Vc 表、简并、亮斑、单模条件",
    "form": "简答 · 填空 · 计算",
    "from": "明确",
-   "count": "三套卷都考：25 简答 3、24 简答 3；23 填空 12；24 综合 2 用色散补偿",
+   "count": "三套卷都考：简答 2、填空 3；23 简答 1；三套综合题第 1 题",
    "basis": [
     {
      "file": "25下半年光纤光学真题-2.jpg",
      "page": 2,
-     "note": "简答 3"
+     "note": "简答 2"
+    },
+    {
+     "file": "23下半年光纤光学真题-2(原卷).jpeg",
+     "page": 2,
+     "note": "简答 1（LP15 截止）"
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "name": "渐变光纤：局部 NA、平方律场解、模场半径、导模数",
+   "form": "简答 · 填空",
+   "from": "明确",
+   "count": "三套卷都考：25 简答 5、24 简答 5（g(r) 图）；25/24 填空 9（基模）",
+   "basis": [
+    {
+     "file": "25下半年光纤光学真题-2.jpg",
+     "page": 2,
+     "note": "简答 5"
     },
     {
      "file": "24下半年光纤光学真题-2.jpg",
+     "page": 2,
+     "note": "简答 5"
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "name": "损耗与测量：dB/km、三类损耗、理论极限、OTDR",
+   "form": "填空 · 计算",
+   "from": "明确",
+   "count": "三套卷都考：23 填空 7/11/15、24 填空 10、25 填空 10；25/24 综合 2",
+   "basis": [
+    {
+     "file": "25下半年光纤光学真题-3.jpg",
+     "page": 3,
+     "note": "综合 2"
+    },
+    {
+     "file": "24下半年光纤光学真题-3.jpg",
+     "page": 3,
+     "note": "综合 2"
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "name": "色散与带宽：D 定义、三种机理、正常/反常",
+   "form": "简答 · 填空 · 计算",
+   "from": "明确",
+   "count": "三套卷都考：25/24 简答 3、23 填空 12、24 综合 2（色散补偿）",
+   "basis": [
+    {
+     "file": "25下半年光纤光学真题-2.jpg",
      "page": 2,
      "note": "简答 3"
     },
@@ -1141,11 +1180,11 @@ a.btn{text-decoration:none}
    ]
   },
   {
-   "id": "t5",
-   "name": "器件：耦合器、FBG/LPG、隔离器/环形器、EDFA、PCF",
+   "id": "t8",
+   "name": "器件：自聚焦透镜、耦合器、FBG/LPG、隔离器/环形器、EDFA、PCF",
    "form": "综合 · 简答 · 填空 · 单选",
    "from": "明确",
-   "count": "三套卷都考：综合 3（耦合器，三套都有）、综合 4（设计题，三套不同）、简答 4/5（PCF、FBG）、填空 1/12",
+   "count": "三套卷都考：综合 3（耦合器）、综合 4（设计题）、简答 4/5、填空 1/6/12",
    "basis": [
     {
      "file": "25下半年光纤光学真题-3.jpg",
@@ -1156,11 +1195,6 @@ a.btn{text-decoration:none}
      "file": "24下半年光纤光学真题-3.jpg",
      "page": 3,
      "note": "综合 3、4"
-    },
-    {
-     "file": "23下半年光纤光学真题-3(原卷).jpeg",
-     "page": 3,
-     "note": "综合 2、4"
     }
    ]
   }
@@ -1170,182 +1204,44 @@ a.btn{text-decoration:none}
    "id": "l1",
    "type": "lesson",
    "topic": "t1",
-   "title": "三个参数：Δ、NA、V",
-   "minutes": 7,
-   "src": {
-    "from": "补充",
-    "checked": true
-   },
-   "one": "光纤的大多数计算，第一步是把一根光纤归结为三个参数：相对折射率差 $\\Delta$、数值孔径 $\\mathrm{NA}$、归一化频率 $V$。$\\Delta$ 刻画芯包折射率差，$\\mathrm{NA}$ 给出最大接收角（$\\sin\\theta_{\\max}=\\mathrm{NA}$），$V$ 决定给定波长下能容纳多少导模。",
-   "why": "以阶跃光纤 $n_1=1.5$、$n_2=1.48$ 为例，分三步算：\n① 折射率差：$\\Delta=\\dfrac{n_1^2-n_2^2}{2n_1^2}\\approx0.013$，芯区比包层折射率高约 1.3%。\n② 收光能力：$\\mathrm{NA}=\\sqrt{n_1^2-n_2^2}=n_1\\sqrt{2\\Delta}=0.244$，最大接收角 $\\theta_{\\max}=\\arcsin(\\mathrm{NA})\\approx14^\\circ$。\n③ 归一化频率：$V=\\dfrac{2\\pi a}{\\lambda}\\mathrm{NA}$。$a=5\\,\\mu\\mathrm{m}$、$\\lambda=1.55\\,\\mu\\mathrm{m}$ 时 $V\\approx4.9>2.405$，多模；$a=2\\,\\mu\\mathrm{m}$ 时 $V\\approx2.0<2.405$，只剩 $\\mathrm{HE}_{11}$，即单模。\n$V$ 是给定波长下导模数的量度；单模条件 $V<2.405$ 来自 $J_0(V)=0$ 的第一个零点。",
-   "memo": "$\\Delta$ 定差、$\\mathrm{NA}$ 定角、$V$ 定模式数；阶跃光纤 $V<2.405$ 单模。",
-   "example": {
-    "stem": "阶跃光纤 $n_1=1.5$、$n_2=1.48$，$a=2.5\\,\\mu\\mathrm{m}$，$\\lambda=1.31\\,\\mu\\mathrm{m}$。求 $\\Delta$、$\\mathrm{NA}$、$V$，并判断是否单模。",
-    "steps": [
-     "$\\Delta=\\dfrac{n_1^2-n_2^2}{2n_1^2}=\\dfrac{2.25-2.1904}{4.5}=0.0132$",
-     "$\\mathrm{NA}=\\sqrt{n_1^2-n_2^2}=\\sqrt{0.0596}=0.244$",
-     "$V=\\dfrac{2\\pi a\\,\\mathrm{NA}}{\\lambda}=\\dfrac{2\\pi\\times2.5\\times0.244}{1.31}=2.93$",
-     "$V=2.93>2.405$，不是单模"
-    ],
-    "answer": "$\\Delta=1.32\\times10^{-2}$，$\\mathrm{NA}=0.244$，$V=2.93$，不是单模",
-    "src": {
-     "from": "自编"
-    }
-   },
-   "real": {
-    "stem": "（23 下 综合 1 第 1 问）石英光纤：$n_1=1.51$（$r<6\\,\\mu\\mathrm{m}$）、$n_2=1.45$（$r\\geq6\\,\\mu\\mathrm{m}$），工作波长 $\\lambda=1.31\\,\\mu\\mathrm{m}$。求数值孔径 $\\mathrm{NA}$。",
-    "answer": "$\\mathrm{NA}=\\sqrt{n_1^2-n_2^2}=\\sqrt{1.51^2-1.45^2}=\\sqrt{0.1776}=0.421$",
-    "src": {
-     "from": "原题",
-     "file": "23下半年光纤光学真题-3(原卷).jpeg",
-     "page": 3,
-     "quote": "（1）数值孔径；",
-     "checked": true
-    }
-   },
-   "try": {
-    "stem": "阶跃光纤 $n_1=1.5$、$n_2=1.48$，$a=2.5\\,\\mu\\mathrm{m}$（就是上面例题那根，参数重抄一遍）。把工作波长从 $1.31\\,\\mu\\mathrm{m}$ 换成 $1.55\\,\\mu\\mathrm{m}$，$V$ 变为多少？还是单模吗？",
-    "answer": "$V=2.93\\times\\dfrac{1.31}{1.55}\\approx2.47$，仍略大于 2.405，不是单模",
-    "steps": [
-     "$V$ 与 $\\lambda$ 成反比",
-     "$2.93\\times1.31/1.55\\approx2.47$",
-     "$2.47>2.405$ → 不是单模"
-    ]
-   }
-  },
-  {
-   "id": "l2",
-   "type": "lesson",
-   "topic": "t2",
-   "title": "导模与截止",
+   "title": "第1节 光纤的结构与参数",
    "minutes": 8,
    "src": {
     "from": "补充",
     "checked": true
    },
-   "one": "导模是横向场分布稳定、纵向按 $e^{-j\\beta z}$ 传播的模式，$\\beta$ 是它的本征值。每个模式有一个截止值 $V_c$，$V>V_c$ 才存在。做题只用到两件事：拿 $V$ 查表判断有哪些模式；拿 $\\mathrm{LP}_{lm}$ 说出简并重数和它由哪些精确模式组成。",
-   "why": "① 截止从哪来：包层里 $W=0$ 时模式刚好截止，此时 $U=V$；纤芯取 $J_l$、包层取 $K_l$，代入边界条件就得 $V_c$。TE$_{0m}$、TM$_{0m}$（$l=0$）的截止条件是 $J_0(V_c)=0$；$\\mathrm{LP}_{lm}$（$l\\geq1$）是 $J_{l-1}(V_c)=0$；$\\mathrm{LP}_{0m}$ 是 $J_1(V_c)=0$。\n② 常用 $V_c$ 表：$\\mathrm{LP}_{01}$ 为 0（永不截止）；$\\mathrm{LP}_{11}$ 为 2.405；$\\mathrm{LP}_{21}$、$\\mathrm{LP}_{02}$ 为 3.832；$\\mathrm{LP}_{31}$ 为 5.136；$\\mathrm{LP}_{12}$ 为 5.520。\n③ 判模式三步：算出 $V$ → 表里 $V_c<V$ 的全列出来 → 写成 LP 名。例：$V=3.32$ 时 2.405 < 3.32 < 3.832，只有 $\\mathrm{LP}_{01}$、$\\mathrm{LP}_{11}$；$V=2.0$ 时只剩 $\\mathrm{LP}_{01}$，即单模。\n④ LP 与精确模式的对应：弱导近似下 $\\mathrm{LP}_{0m}=\\mathrm{HE}_{1m}$；$\\mathrm{LP}_{1m}=\\mathrm{TE}_{0m}+\\mathrm{TM}_{0m}+\\mathrm{HE}_{2m}$；$l\\geq2$ 时 $\\mathrm{LP}_{lm}=\\mathrm{EH}_{l-1,m}+\\mathrm{HE}_{l+1,m}$。\n⑤ 简并重数：$l=0$ 只有两个正交偏振，两重；$l\\geq1$ 还有 $\\cos l\\varphi$、$\\sin l\\varphi$ 两种角向分布，四重。",
-   "memo": "$V_c$：0、2.405、3.832、5.136、5.520\n$l=0$ 两重，$l\\geq1$ 四重\n$\\mathrm{LP}_{lm}=\\mathrm{EH}_{l-1,m}+\\mathrm{HE}_{l+1,m}$",
+   "one": "光纤由纤芯、包层、涂覆层组成，靠芯包折射率差形成全反射导光。描述一根光纤用三个参数：相对折射率差 $\\Delta$、数值孔径 $\\mathrm{NA}$、归一化频率 $V$，外加折射率分布形状 $g$。",
+   "why": "① 结构：纤芯折射率 $n_1$、包层 $n_2<n_1$、外面是涂覆层（保护）。包层的作用是降低界面折射率、形成全反射把光限制在纤芯里，同时保护纤芯、增加强度。\n② 折射率分布：$n^2(r)=n_1^2\\left[1-2\\Delta\\left(\\dfrac{r}{a}\\right)^g\\right]$。$g=2$ 是平方律（抛物线），$g\\to\\infty$ 是阶跃。\n③ 参数：$\\Delta=\\dfrac{n_1^2-n_2^2}{2n_1^2}\\approx\\dfrac{n_1-n_2}{n_1}$，$\\mathrm{NA}=\\sqrt{n_1^2-n_2^2}=n_1\\sqrt{2\\Delta}$，$V=\\dfrac{2\\pi a}{\\lambda}\\mathrm{NA}$。\n④ 制备：MCVD、OVD、VAD、PCVD（没有 MBE，那是半导体外延）。MCVD = 高温化学气相沉积：SiCl₄ + O₂ → SiO₂ 微粒，沉积在石英管内壁。\n⑤ 窗口：0.85 / 1.31 / 1.55 μm，其中 1.55 μm 损耗最低（约 0.2 dB/km）。",
+   "memo": "结构三件套；包层=降折射率+全反射限制；g=2 平方律、g=∞ 阶跃；MCVD；三个窗口 0.85/1.31/1.55。",
    "example": {
-    "stem": "阶跃光纤 $a=4\\,\\mu\\mathrm{m}$、$\\mathrm{NA}=0.132$，$\\lambda=1\\,\\mu\\mathrm{m}$。求 $V$，并判断能传哪些 LP 模。",
+    "stem": "阶跃光纤 $n_1=1.5$、$n_2=1.48$，$a=2.5\\,\\mu\\mathrm{m}$，$\\lambda=1.31\\,\\mu\\mathrm{m}$。求 $\\Delta$、$\\mathrm{NA}$、$V$。",
     "steps": [
-     "$V=\\dfrac{2\\pi a\\,\\mathrm{NA}}{\\lambda}=\\dfrac{2\\pi\\times4\\times0.132}{1}=3.32$",
-     "查表：$\\mathrm{LP}_{11}$ 的 $V_c=2.405<3.32$ → 存在；$\\mathrm{LP}_{21}$、$\\mathrm{LP}_{02}$ 的 $V_c=3.832>3.32$ → 截止",
-     "结论：只有 $\\mathrm{LP}_{01}$、$\\mathrm{LP}_{11}$"
+     "$\\Delta=\\dfrac{2.25-2.1904}{4.5}=0.0132$",
+     "$\\mathrm{NA}=\\sqrt{0.0596}=0.244$",
+     "$V=\\dfrac{2\\pi\\times2.5\\times0.244}{1.31}=2.93$"
     ],
-    "answer": "$V=3.32$，只传 $\\mathrm{LP}_{01}$ 和 $\\mathrm{LP}_{11}$",
+    "answer": "$\\Delta=1.32\\times10^{-2}$，$\\mathrm{NA}=0.244$，$V=2.93$",
     "src": {
      "from": "自编"
     }
    },
    "real": {
-    "stem": "（25 下 简答 2）为什么 $\\mathrm{LP}_{01}$ 模式只有两重简并？",
-    "answer": "弱导近似下 $\\mathrm{LP}_{01}=\\mathrm{HE}_{11}$，由两个正交偏振的 $\\mathrm{HE}_{11}$ 组成：场分布相同、传播常数相同，只差偏振方向，所以只有两重简并（$l=0$，没有 $\\cos l\\varphi$ 与 $\\sin l\\varphi$ 两种角向）。$l\\geq1$ 的 LP 模才有四重。",
-    "src": {
-     "from": "原题",
-     "file": "25下半年光纤光学真题-2.jpg",
-     "page": 2,
-     "quote": "为什么 LP01 模式只有两重简并？",
-     "checked": true
-    }
-   },
-   "try": {
-    "stem": "$\\mathrm{LP}_{21}$ 是几重简并？它由哪几个精确模式组成？",
-    "answer": "四重；由 $\\mathrm{EH}_{11}$ 与 $\\mathrm{HE}_{31}$ 组成",
-    "steps": [
-     "$l=2\\geq1$ → 四重（两个偏振 × $\\cos2\\varphi$、$\\sin2\\varphi$）",
-     "$l\\geq2$ 用 $\\mathrm{LP}_{lm}=\\mathrm{EH}_{l-1,m}+\\mathrm{HE}_{l+1,m}$ → $\\mathrm{EH}_{11}$、$\\mathrm{HE}_{31}$"
-    ]
-   }
-  },
-  {
-   "id": "l4",
-   "type": "lesson",
-   "topic": "t2",
-   "title": "波导场方程：三次分离与模式分类",
-   "minutes": 6,
-   "src": {
-    "from": "补充",
-    "checked": true
-   },
-   "one": "把麦克斯韦方程化成波导场方程，靠三次分离变量：时间 $t$、纵向 $z$、角向 $\\varphi$。解出来纤芯是贝塞尔 $J_l$、包层是修正贝塞尔 $K_l$。模式按纵向分量 $E_z$、$H_z$ 是否为零分成 TE、TM、HE、EH 四类。",
-   "why": "① 介质无源、线性、各向同性且均匀 → 时间可分离：取单色 $e^{j\\omega t}$，麦克斯韦方程化为亥姆霍兹方程。\n② 光纤沿 $z$ 向均匀且无限长 → $z$ 可分离：取 $e^{-j\\beta z}$，三维问题降成横向二维。\n③ 横截面是圆 → $\\varphi$ 可分离：取 $e^{jl\\varphi}$，只剩径向的贝塞尔方程。纤芯里场要有限取 $J_l(Ur/a)$，包层里场要衰减取 $K_l(Wr/a)$。\n④ 模式按纵向分量分类：TE 无 $E_z$（$E_z=0$、$H_z\\neq0$）；TM 无 $H_z$（$H_z=0$、$E_z\\neq0$）；HE、EH 两个纵向分量都不为零；TEM 两者皆零，光纤里不存在。",
-   "memo": "三次分离：$t$→亥姆霍兹、$z$→$e^{-j\\beta z}$、$\\varphi$→$e^{jl\\varphi}$\nTE 无 $E_z$、TM 无 $H_z$、HE/EH 都有",
-   "example": {
-    "stem": "判断：$\\mathrm{HE}_{11}$ 模的 $E_z$、$H_z$ 是否为零？$\\mathrm{TE}_{01}$ 呢？",
-    "steps": [
-     "HE 模：$E_z$、$H_z$ 都不为零（弱导下都远小于横向分量）",
-     "$\\mathrm{TE}_{01}$：$E_z=0$，$H_z\\neq0$"
-    ],
-    "answer": "$\\mathrm{HE}_{11}$ 的 $E_z$、$H_z$ 都非零；$\\mathrm{TE}_{01}$ 是 $E_z=0$、$H_z\\neq0$",
-    "src": {
-     "from": "自编"
-    }
-   },
-   "real": {
-    "stem": "（23 下 简答 2）简述均匀折射率分布光纤中贝塞尔方程场解的选取依据。",
-    "answer": "纤芯 $r<a$ 内场必须有界，取第一类贝塞尔函数 $J_l(Ur/a)$（在 $r=0$ 有限）；包层 $r>a$ 内场必须随 $r$ 衰减到零，取第二类修正贝塞尔函数 $K_l(Wr/a)$；两区场在 $r=a$ 处切向分量连续，由此得到本征值方程，解出 $\\beta$。",
-    "src": {
-     "from": "原题",
-     "file": "23下半年光纤光学真题-2(原卷).jpeg",
-     "page": 2,
-     "quote": "简述均匀折射率光纤贝塞尔方程场解的选取依据",
-     "checked": true
-    }
-   },
-   "try": {
-    "stem": "按纵向分量判断：$\\mathrm{TM}_{01}$ 的 $E_z$、$H_z$ 各是什么？$\\mathrm{EH}_{11}$ 呢？",
-    "answer": "$\\mathrm{TM}_{01}$：$H_z=0$、$E_z\\neq0$；$\\mathrm{EH}_{11}$：$E_z$、$H_z$ 都非零",
-    "steps": [
-     "TM 只有横向磁场 → $H_z=0$",
-     "EH 两个纵向分量都在 → 都非零"
-    ]
-   }
-  },
-  {
-   "id": "l3",
-   "type": "lesson",
-   "topic": "t1",
-   "title": "自聚焦透镜：A、√A、P、节距",
-   "minutes": 6,
-   "src": {
-    "from": "补充",
-    "checked": true
-   },
-   "one": "自聚焦透镜（GRIN）是一段折射率沿径向按平方律减小的圆柱介质，光线在里面走正弦轨迹，走满一个周期就回到同一点——所以叫「自聚焦」。描述它只用两个量：自聚焦常数 $\\sqrt{A}$（也叫聚焦参数）和节距 $P$。",
-   "why": "① 折射率分布：透镜写成 $n^2(r)=n_0^2(1-Ar^2)$，用光纤的语言写是 $n^2(r)=n_1^2\\left[1-2\\Delta(r/a)^2\\right]$。两式对比得 $A=\\dfrac{2\\Delta}{a^2}$。\n② 聚焦参数：开方得 $\\sqrt{A}=\\dfrac{\\sqrt{2\\Delta}}{a}$，单位 $1/\\mathrm{mm}$，就是「聚焦参数」（也叫自聚焦常数）。\n③ 节距：近轴光线轨迹 $r(z)=r_0\\cos(\\sqrt{A}z)+\\dfrac{\\theta_0}{\\sqrt{A}}\\sin(\\sqrt{A}z)$，正弦的周期就是节距 $P=\\dfrac{2\\pi}{\\sqrt{A}}$。\n④ 用法：取 $P/4$ 长，出射为平行光（准直）；取 $P/2$ 长，物点成像于一点。\n⑤ 真题数值：$2a=4\\,\\mathrm{mm}$、$\\Delta=0.005$ → $a=2\\,\\mathrm{mm}$、$\\sqrt{A}=\\dfrac{\\sqrt{0.01}}{2}=0.05\\,\\mathrm{mm^{-1}}$、$P=125.7\\,\\mathrm{mm}$、$P/4=31.4\\,\\mathrm{mm}$。",
-   "memo": "$A=\\dfrac{2\\Delta}{a^2}$，$\\sqrt{A}=\\dfrac{\\sqrt{2\\Delta}}{a}$；$P=\\dfrac{2\\pi}{\\sqrt{A}}$；$P/4$ 准直、$P/2$ 成像。$a$ 是半径。",
-   "example": {
-    "stem": "某自聚焦透镜 $2a=2\\,\\mathrm{mm}$、$\\Delta=0.01$。求自聚焦常数 $\\sqrt{A}$、节距 $P$、$P/4$ 长度。",
-    "steps": [
-     "$a=1\\,\\mathrm{mm}$",
-     "$\\sqrt{A}=\\dfrac{\\sqrt{2\\times0.01}}{1}=0.141\\,\\mathrm{mm^{-1}}$",
-     "$P=\\dfrac{2\\pi}{0.141}=44.4\\,\\mathrm{mm}$",
-     "$P/4=11.1\\,\\mathrm{mm}$"
-    ],
-    "answer": "$\\sqrt{A}=0.141\\,\\mathrm{mm^{-1}}$，$P=44.4\\,\\mathrm{mm}$，$P/4=11.1\\,\\mathrm{mm}$",
-    "src": {
-     "from": "自编"
-    }
-   },
-   "real": {
-    "stem": "（25 下 填空 6）有一 $P/4$ 节距自聚焦透镜，折射率分布遵从平方律分布。芯径 $2a=4\\,\\mathrm{mm}$，相对折射率差 0.005，纤芯折射率 1.5。则透镜的聚焦参数为 ______（$1/\\mathrm{mm}$）；自聚焦透镜的长度为 ______$\\mathrm{mm}$。",
-    "answer": "聚焦参数 $\\sqrt{A}=\\dfrac{\\sqrt{2\\Delta}}{a}=\\dfrac{\\sqrt{0.01}}{2}=0.05\\,\\mathrm{mm^{-1}}$；长度取 $P/4=\\dfrac{\\pi}{2\\sqrt{A}}=\\dfrac{\\pi}{0.1}\\approx31.4\\,\\mathrm{mm}$",
+    "stem": "（25 下 填空 2，改成判断）制造光纤预制棒的 MCVD 工艺，其化学反应机理是「高温下 SiCl₄ 与 O₂ 反应生成 SiO₂ 微粒并沉积」。（对/错）",
+    "answer": "对。MCVD 是改进化学气相沉积，靠高温氧化反应生成 SiO₂ 沉积在石英管内壁。",
     "src": {
      "from": "原题",
      "file": "25下半年光纤光学真题-1.jpg",
      "page": 1,
-     "quote": "有一 P/4 节距自聚焦透镜……聚焦参数为",
+     "quote": "制造光纤预制棒的MCVD工艺的化学反应机理是",
      "checked": true
     }
    },
    "try": {
-    "stem": "一段 $P/4$ 节距的自聚焦透镜长 $6.28\\,\\mathrm{mm}$。求 $\\sqrt{A}$ 与节距 $P$。",
-    "answer": "$\\sqrt{A}=\\dfrac{\\pi}{2\\times6.28}=0.25\\,\\mathrm{mm^{-1}}$，$P=25.1\\,\\mathrm{mm}$",
+    "stem": "判断：光纤的包层作用是「提高纤芯折射率，让光更容易耦合进光纤」。（对/错）",
+    "answer": "错。包层折射率比纤芯低，作用是形成全反射把光限制在纤芯里，并保护纤芯。",
     "steps": [
-     "$P/4=\\dfrac{\\pi}{2\\sqrt{A}}$ 反解 $\\sqrt{A}=\\dfrac{\\pi}{2L}$",
-     "$\\sqrt{A}=3.14/12.56=0.25$",
-     "$P=\\dfrac{2\\pi}{0.25}=25.1\\,\\mathrm{mm}$"
+     "包层 n₂ < 纤芯 n₁",
+     "芯包界面全反射 → 光被限制在纤芯"
     ]
    }
   },
@@ -1353,48 +1249,140 @@ a.btn{text-decoration:none}
    "id": "q1",
    "type": "q",
    "topic": "t1",
-   "form": "填空",
+   "form": "选择",
    "src": {
-    "from": "改编",
+    "from": "原题",
     "file": "25下半年光纤光学真题-1.jpg",
     "page": 1,
-    "quote": "阶跃光纤纤芯中解的基本形式",
+    "quote": "标准单模光纤纤芯常用提高折射率的掺杂材料是",
     "checked": true
    },
-   "stem": "阶跃光纤 $n_1=1.5$、$n_2=1.48$。相对折射率差 $\\Delta=$ ______；数值孔径 $\\mathrm{NA}=$ ______（保留三位有效数字）。",
-   "answer": "$\\Delta=1.32\\times10^{-2}$；$\\mathrm{NA}=0.244$",
-   "steps": [
-    "$\\Delta=\\dfrac{n_1^2-n_2^2}{2n_1^2}=\\dfrac{2.25-2.1904}{4.5}=0.0132$",
-    "$\\mathrm{NA}=\\sqrt{n_1^2-n_2^2}=\\sqrt{0.0596}=0.244$"
+   "stem": "标准单模光纤纤芯常用提高折射率的掺杂材料是：",
+   "options": [
+    "A．GeO₂",
+    "B．F",
+    "C．B₂O₃",
+    "D．Si₃N₄"
    ],
-   "pitfall": "$\\Delta$ 的分母是 $2n_1^2$，不是 $n_1^2$；$\\mathrm{NA}$ 是根号里做差，不是 $n_1-n_2$。"
+   "answer": "A",
+   "steps": [
+    "GeO₂ 提高折射率，是纤芯最常用的掺杂",
+    "F、B₂O₃ 降低折射率，多用于包层"
+   ],
+   "distractor": {
+    "option": "B",
+    "why": "F（氟）是降折射率的，用在包层；题干问的是提高纤芯折射率。"
+   }
   },
   {
    "id": "q2",
    "type": "q",
    "topic": "t1",
-   "form": "填空",
+   "form": "判断",
    "src": {
-    "from": "原题",
-    "file": "25下半年光纤光学真题-1.jpg",
-    "page": 1,
-    "quote": "有一 P/4 节距自聚焦透镜……聚焦参数为",
+    "from": "自编",
+    "checked": false
+   },
+   "stem": "判断：数值孔径 $\\mathrm{NA}=n_1\\sqrt{2\\Delta}$，所以 $\\Delta$ 越大，$\\mathrm{NA}$ 越大、光纤收光能力越强。（对/错）",
+   "answer": "对。NA 随 Δ 单调增；NA 越大，最大接收角越大。",
+   "steps": [
+    "$\\mathrm{NA}=\\sqrt{n_1^2-n_2^2}=n_1\\sqrt{2\\Delta}$",
+    "$\\Delta$ 增大 → NA 增大 → $\\theta_{\\max}=\\arcsin(\\mathrm{NA})$ 增大"
+   ]
+  },
+  {
+   "id": "l2",
+   "type": "lesson",
+   "topic": "t2",
+   "title": "第2节 射线光学：程函方程与两个不变量",
+   "minutes": 7,
+   "src": {
+    "from": "补充",
     "checked": true
    },
-   "stem": "有一 $P/4$ 节距自聚焦透镜，平方律分布，芯径 $2a=4\\,\\mathrm{mm}$，相对折射率差 0.005，$n_1=1.5$。聚焦参数 $\\sqrt{A}=$ ______（$1/\\mathrm{mm}$）；透镜长度（$P/4$）$=$ ______$\\mathrm{mm}$。",
-   "answer": "$\\sqrt{A}=0.05\\,\\mathrm{mm^{-1}}$；$L=31.4\\,\\mathrm{mm}$",
-   "steps": [
-    "$\\sqrt{A}=\\dfrac{\\sqrt{2\\Delta}}{a}=\\dfrac{\\sqrt{0.01}}{2}=0.05$",
-    "$P=\\dfrac{2\\pi}{\\sqrt{A}}=125.7\\,\\mathrm{mm}$",
-    "$P/4=31.4\\,\\mathrm{mm}$"
-   ],
-   "pitfall": "$a$ 是半径 $2\\,\\mathrm{mm}$，不是直径 $4\\,\\mathrm{mm}$。"
+   "one": "几何光学把光看成光线：程函方程给出等相位面，射线方程给出光线轨迹。在圆柱光纤里，射线方程导出两个沿程不变的量——第一、第二射线不变量。",
+   "why": "① 程函方程：$|\\nabla Q|^2=n^2$。它的意思是：等相位面的法线方向就是光线方向，光线总是垂直于波面走。\n② 射线方程：$\\dfrac{d}{ds}\\left(n\\dfrac{d\\mathbf{r}}{ds}\\right)=\\nabla n$。物理意义是：光线向折射率大的方向弯曲。\n③ 第一射线不变量：$n(r)\\cos\\theta_z(r)=\\text{const}$（广义折射定理）——光线与光轴夹角随 $r$ 变化，但 $n\\cos\\theta_z$ 不变。\n④ 第二射线不变量：$n(r)\\,r\\,\\dfrac{d\\varphi}{dS}=\\text{const}$——管角向运动。\n⑤ 由此分光线：子午光线（过轴）、斜射光线（不过轴）；渐变光纤的局部数值孔径 $\\mathrm{NA}(r)=n_1\\sqrt{2\\Delta}\\sqrt{1-(r/a)^g}$。",
+   "memo": "程函：$|\\nabla Q|=n$，光线⊥波面；射线方程：向高折射率弯；第一不变量 $n\\cos\\theta_z$，第二 $nr\\,d\\varphi/dS$。",
+   "example": {
+    "stem": "判断：射线方程说明「光线总是向折射率小的方向弯曲」。（对/错）",
+    "steps": [
+     "射线方程 $\\dfrac{d}{ds}(n\\dfrac{d\\mathbf{r}}{ds})=\\nabla n$",
+     "$\\nabla n$ 指向折射率增大的方向"
+    ],
+    "answer": "错。光线向折射率大的方向弯曲。",
+    "src": {
+     "from": "自编"
+    }
+   },
+   "real": {
+    "stem": "（25 下 填空 5，改成判断）在渐变折射率光纤（GIOF）中，第一射线不变量的物理意义是「$n(r)\\cos\\theta_z$ 沿光线保持不变」，即广义折射定理。（对/错）",
+    "answer": "对。这就是广义折射定理：$n(r)\\cos\\theta_z(r)=n(r_0)\\cos\\theta_z(r_0)$。",
+    "src": {
+     "from": "原题",
+     "file": "25下半年光纤光学真题-1.jpg",
+     "page": 1,
+     "quote": "GIOF 中，第一射线不变量物理意义",
+     "checked": true
+    }
+   },
+   "try": {
+    "stem": "填：对子午光线，最佳折射率分布是 ______ 分布；平方律分布下光线周期 $P=$ ______。",
+    "answer": "双曲正割；$P=\\dfrac{2\\pi a}{\\sqrt{2\\Delta}}=\\dfrac{2\\pi}{\\sqrt{A}}$",
+    "steps": [
+     "子午光线最佳：$n(r)=n_1\\mathrm{sech}(\\alpha r)$",
+     "周期由 $\\sqrt{A}=\\sqrt{2\\Delta}/a$ 决定"
+    ]
+   }
+  },
+  {
+   "id": "l3",
+   "type": "lesson",
+   "topic": "t3",
+   "title": "第3节 波导场方程：三次分离与模式分类",
+   "minutes": 7,
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "one": "把麦克斯韦方程化成波导场方程靠三次分离变量：时间 $t$、纵向 $z$、角向 $\\varphi$。解出纤芯是贝塞尔 $J_l$、包层是修正贝塞尔 $K_l$。模式按纵向分量 $E_z$、$H_z$ 是否为零分成 TE、TM、HE、EH 四类。",
+   "why": "① 介质无源、线性、各向同性且均匀 → 时间可分离：取单色 $e^{j\\omega t}$，麦克斯韦方程化为亥姆霍兹方程。\n② 光纤沿 $z$ 向均匀且无限长 → $z$ 可分离：取 $e^{-j\\beta z}$，三维问题降成横向二维。\n③ 横截面是圆 → $\\varphi$ 可分离：取 $e^{jl\\varphi}$，只剩径向的贝塞尔方程。纤芯场要有限取 $J_l(Ur/a)$，包层场要衰减取 $K_l(Wr/a)$。\n④ 模式分类：TE 无 $E_z$（$E_z=0,H_z\\neq0$）；TM 无 $H_z$（$H_z=0,E_z\\neq0$）；HE、EH 两个纵向分量都不为零；TEM 两者皆零，光纤里不存在（需要两个导体）。\n⑤ 纵向分量与横向分量的关系：由麦克斯韦方程的横向分量方程，知道 $E_z$、$H_z$ 就能求出全部横向分量。",
+   "memo": "三次分离：$t$→亥姆霍兹、$z$→$e^{-j\\beta z}$、$\\varphi$→$e^{jl\\varphi}$；TE 无 $E_z$、TM 无 $H_z$、HE/EH 都有、TEM 没有。",
+   "example": {
+    "stem": "判断：$\\mathrm{HE}_{11}$ 模的 $E_z$、$H_z$ 都为零。（对/错）",
+    "steps": [
+     "HE 模两个纵向分量都不为零",
+     "同属 HE 族的还有 HE₂₁、HE₃₁"
+    ],
+    "answer": "错。HE 模 $E_z\\neq0$ 且 $H_z\\neq0$，只是弱导下都很小。",
+    "src": {
+     "from": "自编"
+    }
+   },
+   "real": {
+    "stem": "（25 下 单选 2，改成判断）「TM 模的 $E_z=0$、$H_z\\neq0$」这个说法正确吗？（对/错）",
+    "answer": "错。TM 是 $H_z=0$、$E_z\\neq0$；$E_z=0$、$H_z\\neq0$ 的是 TE 模。",
+    "src": {
+     "from": "原题",
+     "file": "25下半年光纤光学真题-1.jpg",
+     "page": 1,
+     "quote": "下面哪种关于模式的说法是正确的",
+     "checked": true
+    }
+   },
+   "try": {
+    "stem": "写出 $\\mathrm{TE}_{02}$、$\\mathrm{TM}_{02}$ 的 $E_z$、$H_z$ 各是什么。",
+    "answer": "$\\mathrm{TE}_{02}$：$E_z=0$、$H_z\\neq0$；$\\mathrm{TM}_{02}$：$E_z\\neq0$、$H_z=0$",
+    "steps": [
+     "TE 只有横向电场",
+     "TM 只有横向磁场"
+    ]
+   }
   },
   {
    "id": "q3",
    "type": "q",
-   "topic": "t2",
-   "form": "单选",
+   "topic": "t3",
+   "form": "选择",
    "src": {
     "from": "原题",
     "file": "25下半年光纤光学真题-1.jpg",
@@ -1411,19 +1399,19 @@ a.btn{text-decoration:none}
    ],
    "answer": "B",
    "steps": [
-    "TE：电场只有横向分量 → $E_z=0$，$H_z\\neq0$",
-    "TM：$H_z=0$，$E_z\\neq0$",
-    "HE/EH：都非零；TEM：都为零，光纤里不存在"
+    "TE：$E_z=0$、$H_z\\neq0$",
+    "TM：$H_z=0$、$E_z\\neq0$",
+    "HE/EH 都非零；TEM 都为零，光纤里不存在"
    ],
    "distractor": {
     "option": "C",
-    "why": "C 只写了 $E_z=0$，把 TM 说成了 TE 的样子；TM 应是 $E_z\\neq0$、$H_z=0$。"
+    "why": "C 把 TM 写成了 TE 的样子：TM 应该是 $E_z\\neq0$、$H_z=0$。"
    }
   },
   {
    "id": "q4",
    "type": "q",
-   "topic": "t2",
+   "topic": "t3",
    "form": "简答",
    "src": {
     "from": "原题",
@@ -1433,7 +1421,7 @@ a.btn{text-decoration:none}
     "checked": true
    },
    "stem": "说明从麦克斯韦方程到波导场方程三次分离变量的依据。",
-   "answer": "光纤是无源、线性、各向同性的均匀介质，可分离时间变量 $t$（取单色 $e^{j\\omega t}$），得到亥姆霍兹方程；光纤沿轴向均匀且无限长，可分离纵向坐标 $z$（取 $e^{-j\\beta z}$），把三维问题化为横向二维；光纤横截面为圆，可分离角向变量 $\\varphi$（取 $e^{jl\\varphi}$），最后得到只含径向变量的贝塞尔方程。",
+   "answer": "光纤是无源、线性、各向同性的均匀介质，可分离时间变量 $t$（取单色 $e^{j\\omega t}$）得到亥姆霍兹方程；光纤沿轴向均匀且无限长，可分离纵向坐标 $z$（取 $e^{-j\\beta z}$），把三维化为横向二维；光纤横截面为圆，可分离角向变量 $\\varphi$（取 $e^{jl\\varphi}$），最后得到只含径向变量的贝塞尔方程。",
    "points": [
     {
      "label": "介质条件",
@@ -1455,9 +1443,73 @@ a.btn{text-decoration:none}
    "pitfall": "每一步都要说「为什么能分」——介质条件和几何对称性，不能只说「分离了」。"
   },
   {
-   "id": "q9",
+   "id": "l4",
+   "type": "lesson",
+   "topic": "t4",
+   "title": "第4节 模式、截止与 LP 模",
+   "minutes": 9,
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "one": "导模是横向场稳定、纵向按 $e^{-j\\beta z}$ 传播的模式，$\\beta$ 是它的本征值。每个模式有一个截止值 $V_c$，$V>V_c$ 才存在。做题只用到两件事：拿 $V$ 查表判断有哪些模式；拿 $\\mathrm{LP}_{lm}$ 说出简并重数和它由哪些精确模式组成。",
+   "why": "① 截止条件：包层里 $W=0$ 时模式刚好截止，此时 $U=V$。TE$_{0m}$、TM$_{0m}$（$l=0$）截止条件是 $J_0(V_c)=0$；$\\mathrm{LP}_{lm}$（$l\\geq1$）是 $J_{l-1}(V_c)=0$；$\\mathrm{LP}_{0m}$ 是 $J_1(V_c)=0$。\n② 常用 $V_c$ 表：$\\mathrm{LP}_{01}$ 为 0（永不截止）；$\\mathrm{LP}_{11}$ 为 2.405；$\\mathrm{LP}_{21}$、$\\mathrm{LP}_{02}$ 为 3.832；$\\mathrm{LP}_{31}$ 为 5.136；$\\mathrm{LP}_{12}$ 为 5.520。\n③ 判模式三步：算 $V$ → 表里 $V_c<V$ 的全列出来 → 写 LP 名。$V=3.32$ 时只有 $\\mathrm{LP}_{01}$、$\\mathrm{LP}_{11}$。\n④ LP 与精确模式：$\\mathrm{LP}_{0m}=\\mathrm{HE}_{1m}$；$\\mathrm{LP}_{1m}=\\mathrm{TE}_{0m}+\\mathrm{TM}_{0m}+\\mathrm{HE}_{2m}$；$l\\geq2$ 时 $\\mathrm{LP}_{lm}=\\mathrm{EH}_{l-1,m}+\\mathrm{HE}_{l+1,m}$。\n⑤ 简并：$l=0$ 两重（两个正交偏振）；$l\\geq1$ 四重（两偏振 × $\\cos l\\varphi$、$\\sin l\\varphi$）。\n⑥ 亮斑：径向 $m$ 个，角向 $2l$ 个；$l=0$ 中心亮，$l\\neq0$ 中心暗。",
+   "memo": "$V_c$：0、2.405、3.832、5.136、5.520；$l=0$ 两重、$l\\geq1$ 四重；$\\mathrm{LP}_{lm}=\\mathrm{EH}_{l-1,m}+\\mathrm{HE}_{l+1,m}$。",
+   "example": {
+    "stem": "阶跃光纤 $a=4\\,\\mu\\mathrm{m}$、$\\mathrm{NA}=0.132$，$\\lambda=1\\,\\mu\\mathrm{m}$。求 $V$，判断能传哪些 LP 模。",
+    "steps": [
+     "$V=\\dfrac{2\\pi\\times4\\times0.132}{1}=3.32$",
+     "2.405 < 3.32 < 3.832",
+     "只有 $\\mathrm{LP}_{01}$、$\\mathrm{LP}_{11}$"
+    ],
+    "answer": "$V=3.32$，传 $\\mathrm{LP}_{01}$、$\\mathrm{LP}_{11}$",
+    "src": {
+     "from": "自编"
+    }
+   },
+   "real": {
+    "stem": "（25 下 简答 2，改成判断）「$\\mathrm{LP}_{01}$ 之所以只有两重简并，是因为它由两个正交偏振的 $\\mathrm{HE}_{11}$ 组成，场分布和 $\\beta$ 都相同，只差偏振方向。」（对/错）",
+    "answer": "对。$l=0$ 没有 $\\cos l\\varphi$、$\\sin l\\varphi$ 两种角向，所以只有两重。",
+    "src": {
+     "from": "原题",
+     "file": "25下半年光纤光学真题-2.jpg",
+     "page": 2,
+     "quote": "为什么 LP01 模式只有两重简并？",
+     "checked": true
+    }
+   },
+   "try": {
+    "stem": "$\\mathrm{LP}_{21}$ 是几重简并？由哪几个精确模式组成？",
+    "answer": "四重；由 $\\mathrm{EH}_{11}$ 与 $\\mathrm{HE}_{31}$ 组成",
+    "steps": [
+     "$l=2\\geq1$ → 四重",
+     "$\\mathrm{LP}_{lm}=\\mathrm{EH}_{l-1,m}+\\mathrm{HE}_{l+1,m}$"
+    ]
+   }
+  },
+  {
+   "id": "q5",
    "type": "q",
-   "topic": "t2",
+   "topic": "t4",
+   "form": "填空",
+   "src": {
+    "from": "原题",
+    "file": "25下半年光纤光学真题-1.jpg",
+    "page": 1,
+    "quote": "LP_lm(l≠0)线偏振模的模斑，径向亮斑数为，角向亮斑数为",
+    "checked": true
+   },
+   "stem": "$\\mathrm{LP}_{lm}$（$l\\neq0$）线偏振模的模斑：径向亮斑数为 ______，角向亮斑数为 ______。",
+   "answer": "径向 $m$；角向 $2l$",
+   "steps": [
+    "径向由 $J_l$ 的零点数决定，第 $m$ 个根 → $m$ 个亮斑",
+    "角向由 $\\cos l\\varphi$ 的零点决定 → $2l$ 个"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "q",
+   "topic": "t4",
    "form": "填空",
    "src": {
     "from": "自编",
@@ -1466,16 +1518,245 @@ a.btn{text-decoration:none}
    "stem": "阶跃光纤某工作波长下 $V=2.2$。光纤中存在哪些 LP 模？$V=4.0$ 时呢？（只写模式名）",
    "answer": "$V=2.2$：只有 $\\mathrm{LP}_{01}$（单模）；$V=4.0$：$\\mathrm{LP}_{01}$、$\\mathrm{LP}_{11}$、$\\mathrm{LP}_{21}$、$\\mathrm{LP}_{02}$",
    "steps": [
-    "查 $V_c$ 表：$\\mathrm{LP}_{11}$ 2.405、$\\mathrm{LP}_{21}$/$\\mathrm{LP}_{02}$ 3.832",
-    "$V=2.2<2.405$ → 只有 $\\mathrm{LP}_{01}$",
+    "$V_c$ 表：$\\mathrm{LP}_{11}$ 2.405、$\\mathrm{LP}_{21}$/$\\mathrm{LP}_{02}$ 3.832",
+    "$V=2.2<2.405$ → 只剩 $\\mathrm{LP}_{01}$",
     "$V=4.0>3.832$ → 前四个都在"
    ],
    "pitfall": "别把精确模式（TE/TM/HE）和 LP 模混着写；问「哪些 LP 模」就写 LP 名。"
   },
   {
-   "id": "q5",
+   "id": "q7",
    "type": "q",
    "topic": "t4",
+   "form": "计算",
+   "src": {
+    "from": "原题",
+    "file": "23下半年光纤光学真题-3(原卷).jpeg",
+    "page": 3,
+    "quote": "数值孔径；光纤中传输的模式数量；若要实现单模传输，则纤芯半径应如何选择",
+    "checked": true
+   },
+   "stem": "石英光纤：$n_1=1.51$（$r<6\\,\\mu\\mathrm{m}$）、$n_2=1.45$（$r\\geq6\\,\\mu\\mathrm{m}$），$\\lambda=1.31\\,\\mu\\mathrm{m}$。求：（1）数值孔径；（2）模式数量；（3）单模传输时纤芯半径如何选择？",
+   "answer": "（1）$\\mathrm{NA}=0.421$；（2）$V=12.1$，$M\\approx V^2/2\\approx73$；（3）$a<1.19\\,\\mu\\mathrm{m}$",
+   "steps": [
+    "$\\mathrm{NA}=\\sqrt{1.51^2-1.45^2}=0.421$",
+    "$V=\\dfrac{2\\pi\\times6\\times0.421}{1.31}=12.1$",
+    "$M\\approx V^2/2=73$",
+    "$V=2.405$ → $a=\\dfrac{2.405\\lambda}{2\\pi\\mathrm{NA}}=1.19\\,\\mu\\mathrm{m}$"
+   ],
+   "pitfall": "第（3）问求的是半径 $a$，别写成直径。"
+  },
+  {
+   "id": "l5",
+   "type": "lesson",
+   "topic": "t5",
+   "title": "第5节 渐变光纤：局部 NA、场解与导模数",
+   "minutes": 7,
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "one": "渐变光纤的折射率沿径向逐渐减小，光线连续折射、走曲线。平方律分布下场解是高斯×拉盖尔函数，导模数 $M\\approx V^2/4$，大约只有阶跃光纤的一半。",
+   "why": "① 局部数值孔径：$\\mathrm{NA}(r)=n_1\\sqrt{2\\Delta}\\sqrt{1-(r/a)^g}$，越靠外越小，所以外圈的光线会被折回来。\n② 平方律场解：$E\\propto e^{-r^2/W_0^2}\\times$ 拉盖尔多项式；基模记 $\\mathrm{LP}_{00}$，$W_0$ 叫模场半径。\n③ 导模数：阶跃多模 $M\\approx V^2/2$，平方律渐变 $M\\approx V^2/4$。\n④ 最佳分布：子午光线用双曲正割（周期恒定）；螺旋光线用平方律。\n⑤ $g(r)$ 图怎么读：图上一条 $n^2(r)$ 曲线、两条水平线 $n_1^2$、$n_2^2$、一条直线 $n^2(r)-r^2/a^2$。曲线与 $n_2^2$ 的交点给纤芯半径 $a$；两条线把 $r$ 轴分成内散焦面 $b$、外散焦面 $r_1\\ldots r_n$；约束光线在两个焦面之间往返，泄漏光线会穿出去，折射光线直接出射。",
+   "memo": "局部 NA 越往外越小；$M\\approx V^2/4$；基模 $\\mathrm{LP}_{00}$；$g(r)$ 图：$a$ 芯半径、$b$ 内散焦面、$r_1\\ldots$ 外散焦面。",
+   "example": {
+    "stem": "判断：平方律渐变光纤的基模记作 $\\mathrm{LP}_{01}$。（对/错）",
+    "steps": [
+     "平方律场解的主模是 $\\mathrm{LP}_{00}$",
+     "阶跃光纤的基模才是 $\\mathrm{LP}_{01}$"
+    ],
+    "answer": "错。平方律渐变光纤基模是 $\\mathrm{LP}_{00}$。",
+    "src": {
+     "from": "自编"
+    }
+   },
+   "real": {
+    "stem": "（24 下 简答 5，改成判断）「$g(r)$ 图中，约束光线只在 $r>b$ 的区域里传播，不会越过内散焦面。」（对/错）",
+    "answer": "错。约束光线在内散焦面 $b$ 与外散焦面 $r_1$ 之间往返，会越过 $b$。",
+    "src": {
+     "from": "原题",
+     "file": "24下半年光纤光学真题-2.jpg",
+     "page": 2,
+     "quote": "下图为渐变折射率分布光纤中 g(r) 的曲线示意图……",
+     "checked": true
+    }
+   },
+   "try": {
+    "stem": "某平方律渐变光纤 $V=6$。导模数约多少？阶跃型同样 $V$ 时呢？",
+    "answer": "平方律 $M\\approx V^2/4=9$；阶跃 $M\\approx V^2/2=18$",
+    "steps": [
+     "$M\\approx V^2/4=36/4=9$",
+     "$M\\approx V^2/2=18$"
+    ]
+   }
+  },
+  {
+   "id": "q8",
+   "type": "q",
+   "topic": "t5",
+   "form": "填空",
+   "src": {
+    "from": "原题",
+    "file": "25下半年光纤光学真题-1.jpg",
+    "page": 1,
+    "quote": "阶跃光纤和平方律分布光纤基模(LP模)分别是",
+    "checked": true
+   },
+   "stem": "阶跃光纤和平方律分布光纤的基模（LP 模）分别是 ______、______。",
+   "answer": "阶跃：$\\mathrm{LP}_{01}$；平方律：$\\mathrm{LP}_{00}$",
+   "steps": [
+    "阶跃光纤基模 HE₁₁ 在弱导下记 $\\mathrm{LP}_{01}$",
+    "平方律场解主模记 $\\mathrm{LP}_{00}$"
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "q",
+   "topic": "t5",
+   "form": "判断",
+   "src": {
+    "from": "自编",
+    "checked": false
+   },
+   "stem": "判断：同样 $V$ 值下，平方律渐变光纤的导模数大约是阶跃光纤的一半。（对/错）",
+   "answer": "对。阶跃 $M\\approx V^2/2$，平方律 $M\\approx V^2/4$。",
+   "steps": [
+    "阶跃：$M\\approx V^2/2$",
+    "平方律：$M\\approx V^2/4$"
+   ]
+  },
+  {
+   "id": "l6",
+   "type": "lesson",
+   "topic": "t6",
+   "title": "第6节 损耗与测量",
+   "minutes": 8,
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "one": "损耗用每公里衰减的分贝数（dB/km）表示，由吸收、散射、弯曲三类组成；理论最小值是瑞利散射加红外本征吸收，在 1.55 μm 约 0.2 dB/km。",
+   "why": "① 定义：$\\alpha=\\dfrac{10}{L}\\lg\\dfrac{P_{\\mathrm{in}}}{P_{\\mathrm{out}}}$（dB/km，$L$ 取 km）；功率用 dBm 时 $P_{\\mathrm{dBm}}=10\\lg\\dfrac{P_{\\mathrm{mW}}}{1\\,\\mathrm{mW}}$。\n② 吸收：本征吸收分紫外（电子跃迁）和红外（分子振动）；非本征是杂质，OH⁻ 在 0.95 / 1.24 / 1.39 μm 有三个峰。\n③ 散射：瑞利散射与 $1/\\lambda^4$ 成正比，是石英光纤最主要的本征损耗、不可能消除；米氏散射由芯径漂移等缺陷引起。\n④ 弯曲：宏弯（盘绕）与微弯（形变），超过临界半径损耗急剧增大。\n⑤ 测量三种：切断法、插入损耗法、背向散射法（OTDR）。OTDR 两个公式：$L=\\dfrac{ct}{2n_1}$（故障点距离），$\\Delta L=\\dfrac{c\\tau}{2n_1}$（空间分辨率，$\\tau$ 是脉宽）。",
+   "memo": "三类：吸收/散射/弯曲；理论极限=瑞利+红外本征吸收；三种测法；$L=\\dfrac{ct}{2n_1}$、$\\Delta L=\\dfrac{c\\tau}{2n_1}$。",
+   "example": {
+    "stem": "光纤长 3.5 km，注入 1 mW，输出 238 μW。求损耗系数 $\\alpha$。",
+    "steps": [
+     "$238\\,\\mu\\mathrm{W}=0.238\\,\\mathrm{mW}$",
+     "$\\alpha=\\dfrac{10}{3.5}\\lg\\dfrac{1}{0.238}=2.857\\times0.623=1.78$"
+    ],
+    "answer": "$\\alpha\\approx1.78\\,\\mathrm{dB/km}$",
+    "src": {
+     "from": "原题",
+     "file": "23下半年光纤光学真题-1(原卷).jpeg",
+     "page": 1,
+     "quote": "一光纤长3.5km，测得其输入与输出功率分别为0dBm和238μW",
+     "checked": true
+    }
+   },
+   "real": {
+    "stem": "（判断）「瑞利散射损耗与波长的四次方成正比，所以波长越长损耗越大。」（对/错）",
+    "answer": "错。瑞利散射与 $1/\\lambda^4$ 成正比（反比），波长越长损耗越小。",
+    "src": {
+     "from": "自编",
+     "checked": false
+    }
+   },
+   "try": {
+    "stem": "OTDR 脉宽 $\\tau=10\\,\\mathrm{ns}$，$n_1=1.5$。空间分辨率是多少？",
+    "answer": "$\\Delta L=\\dfrac{3\\times10^8\\times10\\times10^{-9}}{2\\times1.5}=1\\,\\mathrm{m}$",
+    "steps": [
+     "$\\Delta L=\\dfrac{c\\tau}{2n_1}$",
+     "代入得 1 m"
+    ]
+   }
+  },
+  {
+   "id": "q10",
+   "type": "q",
+   "topic": "t6",
+   "form": "计算",
+   "src": {
+    "from": "原题",
+    "file": "25下半年光纤光学真题-3.jpg",
+    "page": 3,
+    "quote": "对 a 段光纤，该 OTDR 的空间分辨率是多少米？",
+    "checked": true
+   },
+   "stem": "OTDR 脉冲宽度 $\\tau=100\\,\\mathrm{ns}$，$n_1=1.5$，$c=3\\times10^8\\,\\mathrm{m/s}$。a 段长 5 km，注入 1 mW、输出 0.5 mW。\n（1）空间分辨率多少米？（2）a 段损耗系数 $\\alpha$ 是多少 dB/km？",
+   "answer": "（1）10 m；（2）$0.60\\,\\mathrm{dB/km}$",
+   "steps": [
+    "$\\Delta L=\\dfrac{3\\times10^8\\times100\\times10^{-9}}{2\\times1.5}=10\\,\\mathrm{m}$",
+    "$\\alpha=\\dfrac{10}{5}\\lg2=0.60\\,\\mathrm{dB/km}$"
+   ],
+   "pitfall": "分母是 $2n_1$（往返）；损耗用 $\\lg$ 不是 $\\ln$。"
+  },
+  {
+   "id": "q11",
+   "type": "q",
+   "topic": "t6",
+   "form": "填空",
+   "src": {
+    "from": "原题",
+    "file": "23下半年光纤光学真题-1(原卷).jpeg",
+    "page": 1,
+    "quote": "和 一起构成了光纤损耗的理论最小值",
+    "checked": true
+   },
+   "stem": "______ 和 ______ 一起构成了光纤损耗的理论最小值。",
+   "answer": "瑞利散射（本征散射）、红外本征吸收",
+   "steps": [
+    "本征散射 = 瑞利散射",
+    "本征吸收 = 紫外 + 红外，红外吸收决定长波端"
+   ]
+  },
+  {
+   "id": "l7",
+   "type": "lesson",
+   "topic": "t7",
+   "title": "第7节 色散与带宽",
+   "minutes": 7,
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "one": "色散是群延时随波长变化，用色散系数 $D$ 描述，单位 ps/(nm·km)。三种机理：材料色散、波导色散、模间色散，单模光纤只有前两种。",
+   "why": "① 定义：群延时 $\\tau_g=\\dfrac{d\\beta}{d\\omega}$，$D=\\dfrac{1}{L}\\dfrac{d\\tau_g}{d\\lambda}$；脉冲展宽 $\\Delta\\tau=D\\,L\\,\\Delta\\lambda$。\n② 材料色散：石英折射率 $n(\\lambda)$ 随波长变，不同波长群速不同。\n③ 波导色散：光场在纤芯与包层间的功率分配随波长变，有效折射率跟着变。\n④ 模间色散：多模光纤中不同模式的群速度不同，单模光纤没有这一项。\n⑤ 正常/反常：1.55 μm 材料色散是反常区（$D>0$），长波长传得慢；1.3 μm 附近 $D\\approx0$。\n⑥ 单模 $D=D_m+D_w$，$D_w<0$，所以能做出零色散位移光纤（把零点移到 1.55 μm）。带宽 $BW\\propto1/\\Delta\\tau$。",
+   "memo": "$D$ 单位 ps/(nm·km)；三机理；反常区 $D>0$ 长波慢；单模没有模间色散。",
+   "example": {
+    "stem": "判断：单模光纤中三种色散都存在。（对/错）",
+    "steps": [
+     "单模只传一个模式",
+     "没有模式间的群速差"
+    ],
+    "answer": "错。单模只有材料色散和波导色散，没有模间色散。",
+    "src": {
+     "from": "自编"
+    }
+   },
+   "real": {
+    "stem": "（24 下 简答 3，改成判断）「光纤工作在 C 波段（1550 nm）时属于反常色散区，长波长光传播得快。」（对/错）",
+    "answer": "错。1550 nm 是反常色散区（$D>0$），长波长传播慢，短波长快。",
+    "src": {
+     "from": "原题",
+     "file": "24下半年光纤光学真题-2.jpg",
+     "page": 2,
+     "quote": "如果光纤工作在 C 波段，属于什么色散区？长波长与短波长相比，哪种波长跑得快？",
+     "checked": true
+    }
+   },
+   "try": {
+    "stem": "$D=17\\,\\mathrm{ps/(nm\\cdot km)}$，$L=10\\,\\mathrm{km}$，光源谱宽 $\\Delta\\lambda=1\\,\\mathrm{nm}$。脉冲展宽多少？",
+    "answer": "$\\Delta\\tau=D L\\Delta\\lambda=17\\times10\\times1=170\\,\\mathrm{ps}$",
+    "steps": [
+     "$\\Delta\\tau=D L\\Delta\\lambda$",
+     "代入得 170 ps"
+    ]
+   }
+  },
+  {
+   "id": "q12",
+   "type": "q",
+   "topic": "t7",
    "form": "简答",
    "src": {
     "from": "原题",
@@ -1503,76 +1784,302 @@ a.btn{text-decoration:none}
    "pitfall": "单模光纤没有模间色散，这一点要写明。"
   },
   {
-   "id": "q6",
+   "id": "q13",
    "type": "q",
-   "topic": "t5",
-   "form": "单选",
+   "topic": "t7",
+   "form": "填空",
    "src": {
     "from": "原题",
-    "file": "25下半年光纤光学真题-2.jpg",
-    "page": 2,
-    "quote": "下列光纤通信器件中，属于光有源器件的是",
+    "file": "23下半年光纤光学真题-1(原卷).jpeg",
+    "page": 1,
+    "quote": "通信石英光纤第三个窗口波长",
     "checked": true
    },
-   "stem": "下列光纤通信器件中，属于光有源器件的是：",
-   "options": [
-    "A．光纤连接器",
-    "B．密集波分复用器（DWDM）",
-    "C．光纤隔离器",
-    "D．掺铒光纤放大器（EDFA）"
-   ],
-   "answer": "D",
+   "stem": "通信用石英光纤第三个窗口波长 ______ μm，位于 ______ 色散区（正常/反常），其 ______ 波长光传播慢（长/短）。",
+   "answer": "1.55 μm；反常；长",
    "steps": [
-    "有源＝需要外加能源驱动：光源、探测器、光放大器、激光器、调制器、光开关",
-    "连接器、DWDM、隔离器、耦合器、环形器、衰减器都是无源"
-   ],
-   "distractor": {
-    "option": "C",
-    "why": "隔离器只靠法拉第磁光效应和偏振片，不加电，是无源器件。"
+    "第三窗口 = 1550 nm",
+    "1550 nm 在反常区（D>0）",
+    "反常区长波长群速小、传播慢"
+   ]
+  },
+  {
+   "id": "l8",
+   "type": "lesson",
+   "topic": "t8",
+   "title": "第8节 自聚焦透镜",
+   "minutes": 6,
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "one": "自聚焦透镜（GRIN）是一段折射率沿径向按平方律减小的圆柱介质，光线在里面走正弦轨迹，走满一个周期回到同一点。描述它只用两个量：自聚焦常数 $\\sqrt{A}$（聚焦参数）和节距 $P$。",
+   "why": "① 折射率分布：$n^2(r)=n_0^2(1-Ar^2)$；用光纤的语言写是 $n^2(r)=n_1^2\\left[1-2\\Delta(r/a)^2\\right]$，两式对比得 $A=\\dfrac{2\\Delta}{a^2}$。\n② 聚焦参数：$\\sqrt{A}=\\dfrac{\\sqrt{2\\Delta}}{a}$，单位 $1/\\mathrm{mm}$。\n③ 节距：近轴轨迹 $r(z)=r_0\\cos(\\sqrt{A}z)+\\dfrac{\\theta_0}{\\sqrt{A}}\\sin(\\sqrt{A}z)$，周期 $P=\\dfrac{2\\pi}{\\sqrt{A}}$。\n④ 用法：$P/4$ 长出平行光（准直）；$P/2$ 长物点成像于一点；0.23P、0.29P 用于耦合。\n⑤ 真题数值：$2a=4\\,\\mathrm{mm}$、$\\Delta=0.005$ → $a=2\\,\\mathrm{mm}$、$\\sqrt{A}=0.05\\,\\mathrm{mm^{-1}}$、$P=125.7\\,\\mathrm{mm}$、$P/4=31.4\\,\\mathrm{mm}$。",
+   "memo": "$A=\\dfrac{2\\Delta}{a^2}$，$\\sqrt{A}=\\dfrac{\\sqrt{2\\Delta}}{a}$；$P=\\dfrac{2\\pi}{\\sqrt{A}}$；$P/4$ 准直、$P/2$ 成像；$a$ 是半径。",
+   "example": {
+    "stem": "某自聚焦透镜 $2a=2\\,\\mathrm{mm}$、$\\Delta=0.01$。求 $\\sqrt{A}$、$P$、$P/4$。",
+    "steps": [
+     "$a=1\\,\\mathrm{mm}$",
+     "$\\sqrt{A}=\\dfrac{\\sqrt{0.02}}{1}=0.141\\,\\mathrm{mm^{-1}}$",
+     "$P=\\dfrac{2\\pi}{0.141}=44.4\\,\\mathrm{mm}$",
+     "$P/4=11.1\\,\\mathrm{mm}$"
+    ],
+    "answer": "$\\sqrt{A}=0.141\\,\\mathrm{mm^{-1}}$，$P=44.4\\,\\mathrm{mm}$，$P/4=11.1\\,\\mathrm{mm}$",
+    "src": {
+     "from": "自编"
+    }
+   },
+   "real": {
+    "stem": "（25 下 填空 6）有一 $P/4$ 节距自聚焦透镜，平方律分布，芯径 $2a=4\\,\\mathrm{mm}$，相对折射率差 0.005，纤芯折射率 1.5。聚焦参数为 ______（$1/\\mathrm{mm}$）；透镜长度为 ______$\\mathrm{mm}$。",
+    "answer": "$\\sqrt{A}=0.05\\,\\mathrm{mm^{-1}}$；$P/4=31.4\\,\\mathrm{mm}$",
+    "src": {
+     "from": "原题",
+     "file": "25下半年光纤光学真题-1.jpg",
+     "page": 1,
+     "quote": "有一 P/4 节距自聚焦透镜……聚焦参数为",
+     "checked": true
+    }
+   },
+   "try": {
+    "stem": "一段 $P/4$ 节距的自聚焦透镜长 $6.28\\,\\mathrm{mm}$。求 $\\sqrt{A}$ 与 $P$。",
+    "answer": "$\\sqrt{A}=0.25\\,\\mathrm{mm^{-1}}$，$P=25.13\\,\\mathrm{mm}$",
+    "steps": [
+     "$P/4=\\dfrac{\\pi}{2\\sqrt{A}}$ → $\\sqrt{A}=\\dfrac{\\pi}{2L}=\\dfrac{3.14}{12.56}=0.25$",
+     "$P=\\dfrac{2\\pi}{0.25}=25.13\\,\\mathrm{mm}$"
+    ]
    }
   },
   {
-   "id": "q7",
+   "id": "q14",
    "type": "q",
-   "topic": "t3",
+   "topic": "t8",
+   "form": "填空",
+   "src": {
+    "from": "原题",
+    "file": "25下半年光纤光学真题-1.jpg",
+    "page": 1,
+    "quote": "有一 P/4 节距自聚焦透镜……聚焦参数为",
+    "checked": true
+   },
+   "stem": "有一 $P/4$ 节距自聚焦透镜，平方律分布，芯径 $2a=4\\,\\mathrm{mm}$，相对折射率差 0.005，$n_1=1.5$。聚焦参数 $\\sqrt{A}=$ ______（$1/\\mathrm{mm}$）；长度（$P/4$）$=$ ______$\\mathrm{mm}$。",
+   "answer": "$\\sqrt{A}=0.05\\,\\mathrm{mm^{-1}}$；$L=31.4\\,\\mathrm{mm}$",
+   "steps": [
+    "$\\sqrt{A}=\\dfrac{\\sqrt{2\\Delta}}{a}=\\dfrac{\\sqrt{0.01}}{2}=0.05$",
+    "$P=\\dfrac{2\\pi}{0.05}=125.7$",
+    "$P/4=31.4$"
+   ],
+   "pitfall": "$a$ 是半径 2 mm，不是直径 4 mm。"
+  },
+  {
+   "id": "l9",
+   "type": "lesson",
+   "topic": "t8",
+   "title": "第9节 耦合器与光纤光栅",
+   "minutes": 8,
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "one": "耦合器按分光比把功率分到各端口，插入损耗衡量它带来的附加损耗；光纤光栅是纤芯里周期性的折射率调制，FBG 反射窄带光，LPG 把基模耦合到包层模（带阻）。",
+   "why": "① 耦合器参数：分光比 = 各输出端口功率 / 输出总功率；插入损耗 $IL=-10\\lg\\dfrac{P_{\\mathrm{out}}}{P_{\\mathrm{in}}}$；附加损耗 = 总输出 / 总输入。\n② X 型耦合器：耦合长度 $L_c$。$L=L_c$ 时功率全耦合到另一臂；$L=L_c/3$ 时按 $\\sin^2$、$\\cos^2$ 分配（3:1 那类题）。\n③ FBG：短周期（$\\Lambda\\approx0.5\\,\\mu\\mathrm{m}$），反向模式耦合，$\\lambda_B=2n_{\\mathrm{eff}}\\Lambda$，反射型、窄带。\n④ LPG：长周期（几十~几百 μm），导模与包层模同向耦合，透射型、带阻；常用于 EDFA 增益平坦。\n⑤ 特种光栅：啁啾（周期线性变）→色散补偿；取样→WDM；相移→窄带滤波；闪耀→波矢倾斜。",
+   "memo": "分光比、$IL=-10\\lg(P_{\\mathrm{out}}/P_{\\mathrm{in}})$；$\\lambda_B=2n_{\\mathrm{eff}}\\Lambda$；FBG 反射、LPG 透射。",
+   "example": {
+    "stem": "耦合器从 a 端注入 $10\\,\\mathrm{dBm}$，分光比 3:1，插入损耗 0 dB。两个输出端口各多少 mW、多少 dBm？",
+    "steps": [
+     "$10\\,\\mathrm{dBm}=10\\,\\mathrm{mW}$",
+     "3:1 → $7.5\\,\\mathrm{mW}$ 与 $2.5\\,\\mathrm{mW}$",
+     "$7.5\\,\\mathrm{mW}=8.75\\,\\mathrm{dBm}$；$2.5\\,\\mathrm{mW}=3.98\\,\\mathrm{dBm}$"
+    ],
+    "answer": "$7.5\\,\\mathrm{mW}$（8.75 dBm）与 $2.5\\,\\mathrm{mW}$（3.98 dBm）",
+    "src": {
+     "from": "原题",
+     "file": "25下半年光纤光学真题-3.jpg",
+     "page": 3,
+     "quote": "若从 a 端注入光功率为 10dBm，耦合器分光比为 3:1",
+     "checked": true
+    }
+   },
+   "real": {
+    "stem": "（判断）「FBG 是透射型器件，LPG 是反射型器件。」（对/错）",
+    "answer": "错。FBG 是反射型（窄带反射），LPG 是透射型（把基模耦合到包层模）。",
+    "src": {
+     "from": "自编",
+     "checked": false
+    }
+   },
+   "try": {
+    "stem": "某耦合器输入 $1\\,\\mathrm{mW}$，两个输出端口共 $0.9\\,\\mathrm{mW}$。插入损耗（按总输出算）是多少 dB？",
+    "answer": "$IL=-10\\lg0.9=0.46\\,\\mathrm{dB}$",
+    "steps": [
+     "$IL=-10\\lg(0.9/1)$",
+     "$=-10\\times(-0.0458)=0.46$"
+    ]
+   }
+  },
+  {
+   "id": "q15",
+   "type": "q",
+   "topic": "t8",
    "form": "计算",
    "src": {
     "from": "原题",
     "file": "25下半年光纤光学真题-3.jpg",
     "page": 3,
-    "quote": "对 a 段光纤，该 OTDR 的空间分辨率是多少米？",
+    "quote": "若从 a 端注入光功率为 10dBm，耦合器分光比为 3:1",
     "checked": true
    },
-   "stem": "OTDR 发射的矩形脉冲宽度 $\\tau=100\\,\\mathrm{ns}$，待测光纤 $n_1=1.5$，$c=3\\times10^8\\,\\mathrm{m/s}$。对 a 段（长 5 km）单独测量：注入 1 mW，输出 0.5 mW。\n（1）该 OTDR 的空间分辨率是多少米？\n（2）a 段的损耗系数 $\\alpha$ 是多少 dB/km？",
-   "answer": "（1）$\\Delta L=\\dfrac{c\\tau}{2n_1}=10\\,\\mathrm{m}$；（2）$\\alpha=\\dfrac{10}{5}\\lg\\dfrac{1}{0.5}=0.60\\,\\mathrm{dB/km}$",
+   "stem": "X 型耦合器，a 端注入 $10\\,\\mathrm{dBm}$，分光比 3:1，插入损耗 0 dB。求两个输出端口的功率（mW 与 dBm）。",
+   "answer": "$7.5\\,\\mathrm{mW}$（8.75 dBm）与 $2.5\\,\\mathrm{mW}$（3.98 dBm）",
    "steps": [
-    "$\\Delta L=\\dfrac{3\\times10^8\\times100\\times10^{-9}}{2\\times1.5}=10\\,\\mathrm{m}$",
-    "0 dBm 注入 = 1 mW",
-    "$\\alpha=\\dfrac{10}{L}\\lg\\dfrac{P_{\\mathrm{in}}}{P_{\\mathrm{out}}}=2\\lg2=0.60$"
+    "$10\\,\\mathrm{dBm}=10\\,\\mathrm{mW}$",
+    "3:1 → 7.5 / 2.5 mW",
+    "$10\\lg7.5=8.75$；$10\\lg2.5=3.98$"
    ],
-   "pitfall": "空间分辨率的分母是 $2n_1$（往返）；损耗用 $\\lg$ 不是 $\\ln$。"
+   "pitfall": "dBm 之间不能直接相加，要先换回 mW 再分。"
   },
   {
-   "id": "q8",
+   "id": "q16",
    "type": "q",
-   "topic": "t1",
-   "form": "计算",
+   "topic": "t8",
+   "form": "填空",
    "src": {
     "from": "原题",
-    "file": "23下半年光纤光学真题-3(原卷).jpeg",
-    "page": 3,
-    "quote": "数值孔径；光纤中传输的模式数量；若要实现单模传输，则纤芯半径应如何选择",
+    "file": "25下半年光纤光学真题-1.jpg",
+    "page": 1,
+    "quote": "FBG是 与 发生耦合，其布拉格波长",
     "checked": true
    },
-   "stem": "石英光纤：$n_1=1.51$（$r<6\\,\\mu\\mathrm{m}$）、$n_2=1.45$（$r\\geq6\\,\\mu\\mathrm{m}$），$\\lambda=1.31\\,\\mu\\mathrm{m}$。求：（1）数值孔径；（2）光纤中传输的模式数量；（3）若实现单模传输，纤芯半径应如何选择？",
-   "answer": "（1）$\\mathrm{NA}=0.421$；（2）$V=12.1$，$M\\approx V^2/2\\approx73$；（3）$a<1.19\\,\\mu\\mathrm{m}$",
+   "stem": "FBG 是 ______ 与 ______ 发生耦合，其布拉格波长 $\\lambda_B=$ ______。",
+   "answer": "前向传输的纤芯基模、反向传输的纤芯基模；$\\lambda_B=2n_{\\mathrm{eff}}\\Lambda$",
    "steps": [
-    "$\\mathrm{NA}=\\sqrt{1.51^2-1.45^2}=\\sqrt{0.1776}=0.421$",
-    "$V=\\dfrac{2\\pi a\\,\\mathrm{NA}}{\\lambda}=\\dfrac{2\\pi\\times6\\times0.421}{1.31}=12.1$",
-    "$M\\approx V^2/2=73$",
-    "$V=2.405$ → $a=\\dfrac{2.405\\lambda}{2\\pi\\mathrm{NA}}=1.19\\,\\mu\\mathrm{m}$"
-   ],
-   "pitfall": "第（3）问给的是半径 $a$，答案别写成直径。"
+    "FBG 是反向模式耦合",
+    "$\\lambda_B=2n_{\\mathrm{eff}}\\Lambda$"
+   ]
+  },
+  {
+   "id": "l10",
+   "type": "lesson",
+   "topic": "t8",
+   "title": "第10节 隔离器、环形器与 EDFA",
+   "minutes": 7,
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "one": "隔离器和环形器用法拉第磁光效应实现非互易传输（正向通、反向断）；EDFA 用掺铒光纤在 1.55 μm 把信号放大，噪声主要来自 ASE。",
+   "why": "① 法拉第效应：光沿磁场方向通过磁光介质时偏振面旋转，旋转方向与传播方向无关，正反两次通过会叠加而不是抵消——这就是非互易的来源。\n② 隔离器：起偏器 + 45° 法拉第旋光片 + 检偏器，正向偏振转 45° 后与检偏器平行（通），反向转 45° 后与检偏器垂直（断）。\n③ 环形器：多端口非互易器件，标准三端口按 1→2、2→3 走。\n④ EDFA：掺铒光纤 + 泵浦（980 或 1480 nm）+ WDM 合波 + 隔离器 + 滤波器；Er³⁺ 的放大带在 1.53 μm，与石英光纤第三窗口重合；噪声主要来自放大的自发辐射（ASE）。\n⑤ 光纤激光器 = EDFA + 谐振腔（光栅或反射镜）；放大器没有腔。",
+   "memo": "非互易=法拉第；隔离器正向通反向断；环形器 1→2→3；EDFA：掺铒+980/1480+ASE；激光器有腔、放大器没有。",
+   "example": {
+    "stem": "判断：把 EDFA 两端的隔离器去掉，系统仍能稳定工作。（对/错）",
+    "steps": [
+     "反射光回到放大器会引起自激振荡",
+     "隔离器就是防反射的"
+    ],
+    "answer": "错。反射光会导致 EDFA 自激、噪声恶化，隔离器必须保留。",
+    "src": {
+     "from": "自编"
+    }
+   },
+   "real": {
+    "stem": "（25 下 填空 12，改成判断）「EDFA 的核心增益介质是掺铒光纤，激活离子是 Er³⁺，放大波段与石英光纤 1550 nm 窗口重合，噪声主要来自 ASE。」（对/错）",
+    "answer": "对。这四空就是标准答案。",
+    "src": {
+     "from": "原题",
+     "file": "25下半年光纤光学真题-1.jpg",
+     "page": 1,
+     "quote": "EDFA的核心增益介质是，其激活工作物质是 离子",
+     "checked": true
+    }
+   },
+   "try": {
+    "stem": "填：光纤激光器与光纤放大器在结构上的区别在于 ______。",
+    "answer": "光纤激光器有谐振腔（光栅或反射镜），放大器没有",
+    "steps": [
+     "激光器要选频、形成振荡",
+     "放大器只放大、不选频"
+    ]
+   }
+  },
+  {
+   "id": "q17",
+   "type": "q",
+   "topic": "t8",
+   "form": "填空",
+   "src": {
+    "from": "原题",
+    "file": "25下半年光纤光学真题-1.jpg",
+    "page": 1,
+    "quote": "EDFA的核心增益介质是",
+    "checked": true
+   },
+   "stem": "EDFA 的核心增益介质是 ______，激活工作物质是 ______ 离子，放大波段与石英光纤的 ______ 窗口重合，噪声主要来源于 ______。",
+   "answer": "掺铒光纤；Er³⁺；1550 nm；ASE（放大的自发辐射）",
+   "steps": [
+    "掺铒光纤提供增益",
+    "Er³⁺ 能级在 1.53 μm 附近",
+    "第三窗口 1550 nm",
+    "噪声 = ASE"
+   ]
+  },
+  {
+   "id": "l11",
+   "type": "lesson",
+   "topic": "t8",
+   "title": "第11节 光子晶体光纤（PCF）",
+   "minutes": 6,
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "one": "光子晶体光纤在包层里排布微米级空气孔，用微结构而不是掺杂来导光。两种机理：TIR-PCF 靠包层有效折射率低（全内反射），PBG-PCF 靠光子带隙（空芯导光）。",
+   "why": "① 结构参数：孔径 $d$、孔距 $\\Lambda$、占空比 $d/\\Lambda$，通常与工作波长同量级。\n② TIR-PCF：空气孔让包层有效折射率低于纤芯，光靠全内反射被束缚在纤芯里；改变 $d$、$\\Lambda$ 就能调模场、色散、非线性。\n③ PBG-PCF：纤芯是空芯（或低折射率区），靠光子带隙把光限制在芯中，适合低损耗、高功率传输。\n④ 无截止单模：$d/\\Lambda$ 较小时，包层有效折射率随波长变化很剧烈，归一化频率 $V_{\\mathrm{eff}}$ 几乎不随波长增，所以任意波长都单模。\n⑤ 特点：高双折射、大模场面积、色散可调、非线性强。",
+   "memo": "TIR 靠有效折射率低、PBG 靠带隙；$d/\\Lambda$ 小 → 无截止单模。",
+   "example": {
+    "stem": "判断：TIR-PCF 的导光原理是「包层有效折射率低于纤芯，靠全内反射导光」。（对/错）",
+    "steps": [
+     "空气孔降低包层有效折射率",
+     "芯包界面全反射"
+    ],
+    "answer": "对。这就是折射率导光型 PCF 的原理。",
+    "src": {
+     "from": "自编"
+    }
+   },
+   "real": {
+    "stem": "（25 下 简答 4，改成判断）「折射率导光型 PCF（TIR-PCF）能实现无截止单模，是因为其包层有效折射率随波长变化剧烈，使 $V_{\\mathrm{eff}}$ 几乎不变。」（对/错）",
+    "answer": "对。这正是无截止单模的机理；$d/\\Lambda$ 足够小时任意波长都单模。",
+    "src": {
+     "from": "原题",
+     "file": "25下半年光纤光学真题-2.jpg",
+     "page": 2,
+     "quote": "简述折射率导光型 PCF（TIR-PCF）的导光原理",
+     "checked": true
+    }
+   },
+   "try": {
+    "stem": "判断：PBG-PCF 靠全内反射导光。（对/错）",
+    "answer": "错。PBG-PCF 靠光子带隙导光；靠全内反射的是 TIR-PCF。",
+    "steps": [
+     "PBG = 光子带隙",
+     "TIR = 全内反射"
+    ]
+   }
+  },
+  {
+   "id": "q18",
+   "type": "q",
+   "topic": "t8",
+   "form": "判断",
+   "src": {
+    "from": "自编",
+    "checked": false
+   },
+   "stem": "判断：光子晶体光纤的「无截止单模」是指它在任何波长下都只传一个模式，与 $d/\\Lambda$ 的大小无关。（对/错）",
+   "answer": "错。无截止单模要求 $d/\\Lambda$ 足够小；占空比大了就不再是无截止单模。",
+   "steps": [
+    "$d/\\Lambda$ 小 → $V_{\\mathrm{eff}}$ 几乎不随波长变",
+    "占空比大时单模特性被破坏"
+   ]
   },
   {
    "id": "c1",
@@ -1594,9 +2101,9 @@ a.btn{text-decoration:none}
     "from": "补充",
     "checked": true
    },
-   "front": "归一化频率 $V$ 的定义式？",
-   "back": "$V=\\dfrac{2\\pi a}{\\lambda}\\mathrm{NA}$",
-   "trap": "$a$ 是半径"
+   "front": "包层的作用？",
+   "back": "降低界面折射率、形成全反射把光限制在纤芯，并保护纤芯",
+   "trap": "不是「提高折射率」"
   },
   {
    "id": "c3",
@@ -1606,50 +2113,98 @@ a.btn{text-decoration:none}
     "from": "补充",
     "checked": true
    },
-   "front": "阶跃光纤单模条件？",
-   "back": "$V<2.405$（TE$_{01}$/TM$_{01}$/HE$_{21}$ 在 2.405 截止）",
-   "trap": "平方律是 3.518"
+   "front": "制备光纤预制棒的四种工艺？",
+   "back": "MCVD、OVD、VAD、PCVD",
+   "trap": "MBE 是半导体外延，不是光纤工艺"
   },
   {
    "id": "c4",
    "type": "card",
-   "topic": "t1",
+   "topic": "t2",
    "src": {
     "from": "补充",
     "checked": true
    },
-   "front": "自聚焦透镜的聚焦参数和节距？",
-   "back": "$\\sqrt{A}=\\dfrac{\\sqrt{2\\Delta}}{a}$；$P=\\dfrac{2\\pi}{\\sqrt{A}}$，$P/4=\\dfrac{\\pi}{2\\sqrt{A}}$",
-   "trap": "$a$ 是半径"
+   "front": "第一射线不变量的表达式和物理意义？",
+   "back": "$n(r)\\cos\\theta_z=$ 常数，广义折射定理",
+   "trap": "第二不变量是 $n r\\,d\\varphi/dS$"
   },
   {
    "id": "c5",
    "type": "card",
-   "topic": "t3",
+   "topic": "t4",
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "front": "阶跃光纤单模条件？",
+   "back": "$V<2.405$（平方律是 3.518）",
+   "trap": "$V_c$ 来自 $J_0$ 的第一个零点"
+  },
+  {
+   "id": "c6",
+   "type": "card",
+   "topic": "t4",
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "front": "$\\mathrm{LP}_{lm}$ 由哪些精确模式组成？",
+   "back": "$l=0$：$\\mathrm{HE}_{1m}$；$l=1$：$\\mathrm{TE}_{0m}+\\mathrm{TM}_{0m}+\\mathrm{HE}_{2m}$；$l\\geq2$：$\\mathrm{EH}_{l-1,m}+\\mathrm{HE}_{l+1,m}$",
+   "trap": "简并：$l=0$ 两重、$l\\geq1$ 四重"
+  },
+  {
+   "id": "c7",
+   "type": "card",
+   "topic": "t6",
    "src": {
     "from": "补充",
     "checked": true
    },
    "front": "损耗系数 $\\alpha$ 的公式（dB/km）？",
-   "back": "$\\alpha=\\dfrac{10}{L}\\lg\\dfrac{P_{\\mathrm{in}}}{P_{\\mathrm{out}}}$，$L$ 取 km",
+   "back": "$\\alpha=\\dfrac{10}{L}\\lg\\dfrac{P_{\\mathrm{in}}}{P_{\\mathrm{out}}}$",
    "trap": "$\\lg$ 不是 $\\ln$"
   },
   {
-   "id": "c6",
+   "id": "c8",
    "type": "card",
-   "topic": "t5",
+   "topic": "t6",
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "front": "OTDR 测距与空间分辨率公式？",
+   "back": "$L=\\dfrac{ct}{2n_1}$，$\\Delta L=\\dfrac{c\\tau}{2n_1}$",
+   "trap": "分母是 $2n_1$（往返）"
+  },
+  {
+   "id": "c9",
+   "type": "card",
+   "topic": "t7",
+   "src": {
+    "from": "补充",
+    "checked": true
+   },
+   "front": "色散系数 $D$ 的定义和单位？",
+   "back": "$D=\\dfrac{1}{L}\\dfrac{d\\tau_g}{d\\lambda}$，ps/(nm·km)",
+   "trap": "1550nm 是反常区、长波慢"
+  },
+  {
+   "id": "c10",
+   "type": "card",
+   "topic": "t8",
    "src": {
     "from": "补充",
     "checked": true
    },
    "front": "FBG 的布拉格波长？",
-   "back": "$\\lambda_B=2n_{\\mathrm{eff}}\\Lambda$（反向耦合、窄带反射）",
-   "trap": "LPG 是同向耦合到包层模"
+   "back": "$\\lambda_B=2n_{\\mathrm{eff}}\\Lambda$",
+   "trap": "FBG 反射型，LPG 透射型"
   },
   {
    "id": "o1",
    "type": "outline",
-   "topic": "t2",
+   "topic": "t4",
    "src": {
     "from": "补充",
     "checked": true
@@ -1667,24 +2222,18 @@ a.btn{text-decoration:none}
    ]
   },
   {
-   "id": "rv1",
+   "id": "m1",
    "type": "miss",
    "topic": "t1",
-   "ref": "l1#real",
-   "sub": "a-jj5ap",
+   "stem": "（23 下 综合 1 第 1 问）石英光纤 n₁=1.51、n₂=1.45，求数值孔径。",
+   "said": "0.421",
    "verdict": "只有答案",
    "at": "2026-11-29 23:05",
-   "src": {
-    "from": "原题",
-    "file": "23下半年光纤光学真题-3(原卷).jpeg",
-    "page": 3
-   },
-   "said": "0.421",
-   "why": "数值对：√(1.51²−1.45²)=√0.1776=0.421。但这道是综合题第（1）问，要写过程——先写 NA=√(n₁²−n₂²)，代入 n₁=1.51、n₂=1.45，再给结果。只写结果，过程分拿不到。",
+   "why": "数值对：√(1.51²−1.45²)=√0.1776=0.421。但综合题要写过程：先写 NA=√(n₁²−n₂²)，代入，再给结果。只给结果拿不到过程分。",
    "whyType": "答题格式不对",
    "fix": "NA=√(n₁²−n₂²)=√(1.51²−1.45²)=√0.1776=0.421",
    "again": {
-    "stem": "阶跃光纤 n₁=1.50、n₂=1.47，求数值孔径 NA（写过程）。",
+    "stem": "阶跃光纤 n₁=1.50、n₂=1.47，求数值孔径（写过程）。",
     "answer": "NA=√(2.25−2.1609)=√0.0891=0.298"
    },
    "redo": [
@@ -1692,101 +2241,23 @@ a.btn{text-decoration:none}
    ]
   },
   {
-   "id": "rv2",
+   "id": "m2",
    "type": "miss",
-   "topic": "t1",
-   "ref": "l1#try",
-   "sub": "a-svfz4",
-   "verdict": "对",
-   "at": "2026-11-29 23:05",
-   "said": "2.47 / 不是单模",
-   "why": "对：V 与 λ 成反比，2.93×1.31/1.55≈2.47>2.405，所以不是单模。注意这份是「看过答案以后又改过」的，只能算抄对，不算独立做对；明天换一组数当场验。"
-  },
-  {
-   "id": "rv3",
-   "type": "miss",
-   "topic": "t2",
-   "ref": "l2#try",
-   "sub": "a-hbta5",
-   "verdict": "对",
-   "at": "2026-11-29 23:05",
-   "said": "四重简并，由EH_{1,1}+HE_{3,1}组成",
-   "why": "对：LP₂₁ 的 l=2≥1 → 四重；LP_lm=EH_{l−1,m}+HE_{l+1,m} → EH₁₁+HE₃₁。你自评「半懂」、又改过答案，明天用 LP₃₁（EH₂₁+HE₄₁）再验。注意 l=1 不用这条公式，LP₁m 按 TE₀m+TM₀m+HE₂m 拆。"
-  },
-  {
-   "id": "rv4",
-   "type": "miss",
-   "topic": "t2",
-   "ref": "l4#try",
-   "sub": "a-ekce9",
+   "topic": "t3",
+   "stem": "按纵向分量判断：TM₀₁ 的 E_z、H_z 各是什么？EH₁₁ 呢？",
+   "said": "TM_{01} E_z≠0，E_z=0；EH_{11} E_z≠0，E_z≠0",
    "verdict": "错",
    "at": "2026-11-29 23:05",
-   "said": "TM_{01} E_{z}≠0，E_{z}=0 / EH_{11} E_{z}≠0，E_{z}≠0",
-   "why": "两个分量的名字写混了：TM₀₁ 第二个空要写 H_z=0，不是 E_z=0；EH₁₁ 第二个空要写 H_z≠0。你两行都只写 E_z，说明还没把 E_z、H_z 当成两个独立分量来分。",
+   "why": "两个空都写成了 E_z：TM₀₁ 第二个空要写 H_z=0；EH₁₁ 第二个空要写 H_z≠0。你把 E_z、H_z 当成一个东西了。",
    "whyType": "概念混淆",
    "fix": "TM₀₁：E_z≠0、H_z=0；EH₁₁：E_z≠0、H_z≠0；TE₀₁：E_z=0、H_z≠0",
    "again": {
-    "stem": "写出 TE₀₂、TM₀₂ 的纵向分量 E_z、H_z 各是什么。",
+    "stem": "写出 TE₀₂、TM₀₂ 的 E_z、H_z。",
     "answer": "TE₀₂：Ez=0、Hz≠0；TM₀₂：Ez≠0、Hz=0"
    },
    "redo": [
     "2026-11-30"
    ]
-  },
-  {
-   "id": "rv5",
-   "type": "miss",
-   "topic": "t1",
-   "ref": "l3#real",
-   "sub": "a-n2qsz",
-   "verdict": "对",
-   "at": "2026-11-29 23:05",
-   "said": "0.05；31.41",
-   "why": "对：√A=√(2×0.005)/2=0.05 mm⁻¹；P/4=π/(2×0.05)=31.4 mm。你写 31.41，比 31.4 多一位，考试写 31.4 就行。"
-  },
-  {
-   "id": "rv6",
-   "type": "miss",
-   "topic": "t1",
-   "ref": "l3#try",
-   "sub": "a-nxv2f",
-   "verdict": "对",
-   "at": "2026-11-29 23:05",
-   "said": "0.25；25.12",
-   "why": "对：√A=π/(2×6.28)=0.25 mm⁻¹；P=2π/0.25=25.13 mm。你写 25.12，差在 π 取 3.14 还是 3.1416，考试写 25.1 即可。"
-  },
-  {
-   "id": "rv7",
-   "type": "miss",
-   "topic": "t1",
-   "ref": "q1",
-   "sub": "a-bz7vh",
-   "verdict": "对",
-   "at": "2026-11-29 23:05",
-   "said": "0.0132 / 0.244",
-   "why": "对：Δ=(2.25−2.1904)/(2×2.25)=0.0132；NA=√0.0596=0.244。两个数都对，单位不用写。"
-  },
-  {
-   "id": "rv8",
-   "type": "miss",
-   "topic": "t1",
-   "ref": "q2",
-   "sub": "a-gkfck",
-   "verdict": "对",
-   "at": "2026-11-29 23:05",
-   "said": "0.05 / 31.41",
-   "why": "对。这题和 l3#real 是同一道，你两处都写对了；注意 a 是半径 2 mm。这份是看过答案后改的，明天换数再验。"
-  },
-  {
-   "id": "rv9",
-   "type": "miss",
-   "topic": "t2",
-   "ref": "q9",
-   "sub": "a-6yvmk",
-   "verdict": "对",
-   "at": "2026-11-29 23:05",
-   "said": "LP_{01} / LP_{01}、LP_{11}、LP_{21}、LP_{02}",
-   "why": "对：V=2.2<2.405 只剩 LP₀₁；V=4.0 时 LP₁₁(2.405)、LP₂₁/LP₀₂(3.832) 都在。你自评「半懂」且改过答案，明天用 V=5.2 再验（5.2 时 LP₃₁ 的 5.136 也进来了）。"
   }
  ],
  "extras": [
