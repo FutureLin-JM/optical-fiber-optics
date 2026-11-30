@@ -1013,7 +1013,7 @@ a.btn{text-decoration:none}
  "kind": "review",
  "id": "fiber-optics-2k7q",
  "title": "光纤光学 · 全套速成（11 节 · 对齐课件）",
- "made": "2026-11-30 21:45",
+ "made": "2026-11-30 21:55",
  "exam": {
   "when": "2026-12-03 上午",
   "form": "半开卷 · 一页 A4 · 计算器",
@@ -1031,7 +1031,8 @@ a.btn{text-decoration:none}
   "2026-11-30 21:10 第5节 g(r) 图按课件术语重写（Ī、n̄、内/外散焦面、导模/漏模/辐射模），并把「答题卡模板」整理进去；新增 q25（25 下简答 5 原题）。",
   "2026-11-30 21:25 学生问「GeO₂ 掺杂」为何 A4 里没有：v2 重排时把第1块的掺杂那条删掉了，已补回 A4；第1节把掺杂提到 ⑦ 条开头。",
   "2026-11-30 21:40 刷题改成先按章选，再进题目；题目顶部加了题号条，可直接跳题。",
-  "2026-11-30 21:45 学生给出填空 8 的可能答案：E_z=A·J_m(ur/a)·e^{j(ωt−βz)}，已把三套卷这道填空改为此答案并去掉「未核」。"
+  "2026-11-30 21:45 学生给出填空 8 的可能答案：E_z=A·J_m(ur/a)·e^{j(ωt−βz)}，已把三套卷这道填空改为此答案并去掉「未核」。",
+  "2026-11-30 21:55 按课件 3.2「解的基本形式」修正填空 8：纵向分量含角向 e^{jlφ}，答案写成 J_l(ur/a)e^{jlφ} 与 e^{j(ωt−βz)}；第 4 节①同步补上 e^{jlφ}。"
  ],
  "today": [
   {
@@ -1429,7 +1430,7 @@ a.btn{text-decoration:none}
     "checked": true
    },
    "one": "波导场方程是第 2 章纵横分离的产物。这一节从它的解出发：纤芯贝塞尔 $J$、包层修正贝塞尔 $K$，由边界条件定出本征值 $\\beta$；包层里 $W\\to0$ 就是截止；弱导近似下用 LP 模描述；$V<2.405$ 只传基模。",
-   "why": "① 解的形式：纤芯取第一类贝塞尔 $J_l(Ur/a)$（$r=0$ 处有限），包层取第二类修正贝塞尔 $K_l(Wr/a)$（$r\\to\\infty$ 衰减）。$U=a\\sqrt{k_0^2n_1^2-\\beta^2}$、$W=a\\sqrt{\\beta^2-k_0^2n_2^2}$、$V^2=U^2+W^2$。\n② 本征值方程（又称色散方程）：边界上切向分量连续，代入 $J$、$K$ 得到，解出 $\\beta$。导模的 $\\beta$ 必在 $k_0n_2$ 与 $k_0n_1$ 之间。\n③ 截止：包层里 $W\\to0$ 时模式刚好截止，此时 $U=V$。TE₀ₘ/TM₀ₘ 截止条件 $J_0(V_c)=0$；LPₗₘ（$l\\ge1$）是 $J_{l-1}(V_c)=0$；LP₀ₘ 是 $J_1(V_c)=0$。\n④ $V_c$ 表：LP₀₁ 为 0（永不截止）；LP₁₁ 2.405；LP₂₁、LP₀₂ 3.832；LP₃₁ 5.136；LP₁₂ 5.520。判模式：算 $V$，表里 $V_c<V$ 的全列出来。\n⑤ LP 与精确模式：LP₀ₘ=HE₁ₘ；LP₁ₘ=TE₀ₘ+TM₀ₘ+HE₂ₘ；$l\\ge2$ 时 LPₗₘ=EH$_{l-1,m}$+HE$_{l+1,m}$。\n⑥ 简并与亮斑：$l=0$ 两重（两个偏振），$l\\ge1$ 四重（两偏振×$\\cos/\\sin$）；亮斑径向 $m$ 个、角向 $2l$ 个，$l=0$ 中心亮、$l\\ne0$ 中心暗。\n⑦ 主模标号 $p=l+2m$：$p$ 相同组成模式群；$p$ 越大越高阶、出射角越大、越靠近截止。相速度 $v_p=\\omega/\\beta$，群速度 $v_g=d\\omega/d\\beta$，群延时 $\\tau_g=1/v_g$。综合题问「先后次序」按 $p$ 从小到大（低阶先到）。\n⑧ 色散曲线与单模：把 $\\beta$ 画成 $\\beta$–$V$ 曲线，竖线与曲线交点就是该 $V$ 下的导模数。$V<2.405$ 只存在 HE₁₁（LP₀₁），即单模；紧邻的 TE₀₁、TM₀₁、HE₂₁ 都在 2.405 截止。",
+   "why": "① 解的形式（课件 3.2）：横向分量与纵向分量各自乘 e^{j(ωt−βz)}；纵向分量 E_z=A F(r)e^{jlφ}、H_z=B F(r)e^{jlφ}，纤芯 F(r)=J_l(Ur/a)（有限），包层 F(r)=K_l(Wr/a)（衰减）。U=a√(k0²n1²−β²)、W=a√(β²−k0²n2²)、V²=U²+W²。\n② 本征值方程（又称色散方程）：边界上切向分量连续，代入 $J$、$K$ 得到，解出 $\\beta$。导模的 $\\beta$ 必在 $k_0n_2$ 与 $k_0n_1$ 之间。\n③ 截止：包层里 $W\\to0$ 时模式刚好截止，此时 $U=V$。TE₀ₘ/TM₀ₘ 截止条件 $J_0(V_c)=0$；LPₗₘ（$l\\ge1$）是 $J_{l-1}(V_c)=0$；LP₀ₘ 是 $J_1(V_c)=0$。\n④ $V_c$ 表：LP₀₁ 为 0（永不截止）；LP₁₁ 2.405；LP₂₁、LP₀₂ 3.832；LP₃₁ 5.136；LP₁₂ 5.520。判模式：算 $V$，表里 $V_c<V$ 的全列出来。\n⑤ LP 与精确模式：LP₀ₘ=HE₁ₘ；LP₁ₘ=TE₀ₘ+TM₀ₘ+HE₂ₘ；$l\\ge2$ 时 LPₗₘ=EH$_{l-1,m}$+HE$_{l+1,m}$。\n⑥ 简并与亮斑：$l=0$ 两重（两个偏振），$l\\ge1$ 四重（两偏振×$\\cos/\\sin$）；亮斑径向 $m$ 个、角向 $2l$ 个，$l=0$ 中心亮、$l\\ne0$ 中心暗。\n⑦ 主模标号 $p=l+2m$：$p$ 相同组成模式群；$p$ 越大越高阶、出射角越大、越靠近截止。相速度 $v_p=\\omega/\\beta$，群速度 $v_g=d\\omega/d\\beta$，群延时 $\\tau_g=1/v_g$。综合题问「先后次序」按 $p$ 从小到大（低阶先到）。\n⑧ 色散曲线与单模：把 $\\beta$ 画成 $\\beta$–$V$ 曲线，竖线与曲线交点就是该 $V$ 下的导模数。$V<2.405$ 只存在 HE₁₁（LP₀₁），即单模；紧邻的 TE₀₁、TM₀₁、HE₂₁ 都在 2.405 截止。",
    "memo": "纤芯 J、包层 K；$U,W,V$；$W=0$ 截止；$V_c$ 表 0/2.405/3.832/5.136/5.520；LP 组成与 2/4 重简并；$p=l+2m$；$V<2.405$ 单模。",
    "example": {
     "stem": "阶跃光纤 $a=4\\,\\mu\\mathrm{m}$、$\\mathrm{NA}=0.132$，$\\lambda=1\\,\\mu\\mathrm{m}$。求 $V$，判断能传哪些 LP 模。",
@@ -2542,7 +2543,7 @@ a.btn{text-decoration:none}
    "type": "q",
    "topic": "t4",
    "stem": "阶跃光纤纤芯中解的基本形式可写为：$E_z(r,\\varphi,z,t)=A\\cdot$ ______ $\\cdot$ ______。",
-   "answer": "$J_m\\left(\\dfrac{u}{a}r\\right)$；$e^{j(\\omega t-\\beta z)}$",
+   "answer": "纤芯 $J_l\\left(\\dfrac{u}{a}r\\right)e^{jl\\varphi}$（包层换成 $K_l$）；$e^{j(\\omega t-\\beta z)}$",
    "src": {
     "from": "原题",
     "file": "25下半年光纤光学真题-1.jpg",
@@ -2551,9 +2552,9 @@ a.btn{text-decoration:none}
     "checked": true
    },
    "steps": [
-    "纤芯解 = 贝塞尔函数 × 纵向相位因子：$J_m(ur/a)$ 管径向（$u$ 就是横向传播常数 $U$，$m$ 是角向阶数），$e^{j(\\omega t-\\beta z)}$ 管时间与轴向传播。"
+    "课件 3.2 的解的基本形式：横向部分与纵向部分各自乘 e^{j(ωt−βz)}；纵向分量写成 E_z = A F(r) e^{jlφ}、H_z = B F(r) e^{jlφ}，纤芯 F(r)=J_l(ur/a)（有限），包层 F(r)=K_l(wr/a)（衰减）。"
    ],
-   "pitfall": "有的教材会写成 $A\\,J_m(ur/a)\\cos(m\\varphi)\\,e^{j(\\omega t-\\beta z)}$，多一个 $\\cos(m\\varphi)$；原卷若只有两个空，就按上式填。",
+   "pitfall": "看原卷留了几个空：两个空就写「$J_l(ur/a)e^{jl\\varphi}$」和「$e^{j(\\omega t-\\beta z)}$」；三个空就是 $J_l(ur/a)$、$e^{jl\\varphi}$、$e^{j(\\omega t-\\beta z)}$。包层段把 $J$ 换成 $K$。",
    "form": "填空"
   },
   {
@@ -3041,7 +3042,7 @@ a.btn{text-decoration:none}
    "type": "q",
    "topic": "t4",
    "stem": "阶跃光纤纤芯中解的基本形式可写为：$E_z(r,\\varphi,z,t)=A\\cdot$ ______ $\\cdot$ ______。",
-   "answer": "$J_m\\left(\\dfrac{u}{a}r\\right)$；$e^{j(\\omega t-\\beta z)}$",
+   "answer": "纤芯 $J_l\\left(\\dfrac{u}{a}r\\right)e^{jl\\varphi}$（包层换成 $K_l$）；$e^{j(\\omega t-\\beta z)}$",
    "src": {
     "from": "原题",
     "file": "24下半年光纤光学真题-1.jpg",
@@ -3050,9 +3051,9 @@ a.btn{text-decoration:none}
     "checked": true
    },
    "steps": [
-    "纤芯解 = 贝塞尔函数 × 纵向相位因子：$J_m(ur/a)$ 管径向（$u$ 就是横向传播常数 $U$，$m$ 是角向阶数），$e^{j(\\omega t-\\beta z)}$ 管时间与轴向传播。"
+    "课件 3.2 的解的基本形式：横向部分与纵向部分各自乘 e^{j(ωt−βz)}；纵向分量写成 E_z = A F(r) e^{jlφ}、H_z = B F(r) e^{jlφ}，纤芯 F(r)=J_l(ur/a)（有限），包层 F(r)=K_l(wr/a)（衰减）。"
    ],
-   "pitfall": "有的教材会写成 $A\\,J_m(ur/a)\\cos(m\\varphi)\\,e^{j(\\omega t-\\beta z)}$，多一个 $\\cos(m\\varphi)$；原卷若只有两个空，就按上式填。",
+   "pitfall": "看原卷留了几个空：两个空就写「$J_l(ur/a)e^{jl\\varphi}$」和「$e^{j(\\omega t-\\beta z)}$」；三个空就是 $J_l(ur/a)$、$e^{jl\\varphi}$、$e^{j(\\omega t-\\beta z)}$。包层段把 $J$ 换成 $K$。",
    "form": "填空"
   },
   {
@@ -3541,7 +3542,7 @@ a.btn{text-decoration:none}
    "type": "q",
    "topic": "t4",
    "stem": "阶跃光纤纤芯中解的基本形式可写为：$E_z(r,\\varphi,z,t)=A\\cdot$ ______ $\\cdot$ ______。",
-   "answer": "$J_m\\left(\\dfrac{u}{a}r\\right)$；$e^{j(\\omega t-\\beta z)}$",
+   "answer": "纤芯 $J_l\\left(\\dfrac{u}{a}r\\right)e^{jl\\varphi}$（包层换成 $K_l$）；$e^{j(\\omega t-\\beta z)}$",
    "src": {
     "from": "原题",
     "file": "23下半年光纤光学真题-1(原卷).jpeg",
@@ -3550,9 +3551,9 @@ a.btn{text-decoration:none}
     "checked": true
    },
    "steps": [
-    "纤芯解 = 贝塞尔函数 × 纵向相位因子：$J_m(ur/a)$ 管径向（$u$ 就是横向传播常数 $U$，$m$ 是角向阶数），$e^{j(\\omega t-\\beta z)}$ 管时间与轴向传播。"
+    "课件 3.2 的解的基本形式：横向部分与纵向部分各自乘 e^{j(ωt−βz)}；纵向分量写成 E_z = A F(r) e^{jlφ}、H_z = B F(r) e^{jlφ}，纤芯 F(r)=J_l(ur/a)（有限），包层 F(r)=K_l(wr/a)（衰减）。"
    ],
-   "pitfall": "有的教材会写成 $A\\,J_m(ur/a)\\cos(m\\varphi)\\,e^{j(\\omega t-\\beta z)}$，多一个 $\\cos(m\\varphi)$；原卷若只有两个空，就按上式填。",
+   "pitfall": "看原卷留了几个空：两个空就写「$J_l(ur/a)e^{jl\\varphi}$」和「$e^{j(\\omega t-\\beta z)}$」；三个空就是 $J_l(ur/a)$、$e^{jl\\varphi}$、$e^{j(\\omega t-\\beta z)}$。包层段把 $J$ 换成 $K$。",
    "form": "填空"
   },
   {
