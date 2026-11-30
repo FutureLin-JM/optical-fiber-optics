@@ -2362,182 +2362,170 @@ a.btn{text-decoration:none}
 </script>
 <template data-extra="x1">
 <style>
-.a4{width:210mm;height:297mm;box-sizing:border-box;padding:5mm 4.6mm 3.6mm;background:#fff;color:#111;font:7.6pt/1.28 "Noto Sans CJK SC","Microsoft YaHei",sans-serif;position:relative}
+.a4{width:210mm;height:297mm;box-sizing:border-box;padding:5mm 4.4mm 3.4mm;background:#fff;color:#111;font:7.6pt/1.28 "Noto Sans CJK SC","Microsoft YaHei",sans-serif;position:relative}
 @media print{@page{size:A4;margin:0}}
 .a4 *{box-sizing:border-box}
 .a4 .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.1pt solid #111;padding-bottom:.7mm;margin-bottom:1.2mm}
 .a4 .hd b{font-size:11pt;letter-spacing:.3pt}
-.a4 .hd span{font-size:6.4pt;color:#444}
-.a4 .cols{column-count:3;column-gap:3.2mm;height:278mm}
-.a4 .blk{break-inside:avoid;margin:0 0 1.2mm;border-left:1.5pt solid #111;padding-left:1.2mm}
+.a4 .hd span{font-size:6.2pt;color:#444}
+.a4 .cols{column-count:3;column-gap:3.2mm;height:281mm}
+.a4 .blk{break-inside:avoid;margin:0 0 1.15mm;border-left:1.5pt solid #111;padding-left:1.1mm}
 .a4 .blk.alt{border-left-color:#999}
-.a4 h4{font-size:7.6pt;margin:0 0 .5mm;background:#111;color:#fff;display:inline-block;padding:.1mm 1.2mm;border-radius:.5mm}
-.a4 p{margin:0 0 .5mm}
+.a4 h4{font-size:7.3pt;margin:0 0 .45mm;background:#111;color:#fff;display:inline-block;padding:.1mm 1.1mm;border-radius:.5mm}
+.a4 p{margin:0 0 .42mm}
 .a4 .k{font-weight:700}
 .a4 .t{color:#555}
-.a4 .ft{position:absolute;left:4.6mm;right:4.6mm;bottom:2mm;border-top:.4pt solid #999;padding-top:.5mm;font-size:5.7pt;color:#555;display:flex;justify-content:space-between}
+.a4 .ft{position:absolute;left:4.4mm;right:4.4mm;bottom:1.8mm;border-top:.4pt solid #999;padding-top:.5mm;font-size:5.6pt;color:#555;display:flex;justify-content:space-between}
 </style>
 <div class="a4" data-topic="t1">
   <div class="hd">
-    <b>光纤光学 · 一页 A4（v1）</b>
-    <span>第1–3章 + 第4–6/8章公式 ｜ 2026-12-03 上午 ｜ 单面 ｜ 可带计算器</span>
+    <b>光纤光学 · 一页 A4（v2 按章节）</b>
+    <span>第1–8章 ｜ 2026-12-03 上午 ｜ 单面 ｜ 可带计算器</span>
   </div>
   <div class="cols">
 
-    <div class="blk" data-ask="写出 Δ、NA、V、U、W 的定义式；阶跃光纤单模条件是多少？">
-      <h4>1 基本量</h4>
-      <p>$\Delta=\dfrac{n_1^2-n_2^2}{2n_1^2}\approx\dfrac{n_1-n_2}{n_1}$（相对折射率差）</p>
-      <p>$\mathrm{NA}=\sqrt{n_1^2-n_2^2}=n_1\sqrt{2\Delta}$（数值孔径）</p>
-      <p>$V=\dfrac{2\pi a}{\lambda}\,\mathrm{NA}=\dfrac{2\pi a}{\lambda}n_1\sqrt{2\Delta}$</p>
-      <p>$U=a\sqrt{k_0^2n_1^2-\beta^2}$，$W=a\sqrt{\beta^2-k_0^2n_2^2}$，$V^2=U^2+W^2$</p>
-      <p>导模数 $M\approx V^2/2$（阶跃多模）；$M\approx V^2/4$（平方律）</p>
-      <p><span class="k">单模：</span>$V<2.405$（阶跃）；平方律 $V<3.518$</p>
-      <p>截止波长 $\lambda_c=\dfrac{2\pi a\,\mathrm{NA}}{V_c}$</p>
+    <div class="blk" data-ask="光纤三层结构与包层作用？Δ、NA、V 的定义？四种预制棒工艺？三个窗口？">
+      <h4>1 第1章 结构·分类·制备·参数</h4>
+      <p>三层：纤芯 $n_1$ / 包层 $n_2&lt;n_1$ / 涂覆层；<span class="k">包层=降界面折射率+全反射把光限制在纤芯</span>，并保护纤芯</p>
+      <p>$\Delta=\dfrac{n_1^2-n_2^2}{2n_1^2}\approx\dfrac{n_1-n_2}{n_1}$；$\mathrm{NA}=\sqrt{n_1^2-n_2^2}=n_1\sqrt{2\Delta}$</p>
+      <p>$V=\dfrac{2\pi a}{\lambda}\mathrm{NA}$；$M\approx V^2/2$（阶跃多模）、$V^2/4$（平方律）</p>
+      <p>$n^2(r)=n_1^2\left[1-2\Delta(r/a)^g\right]$：$g=2$ 平方律，$g\to\infty$ 阶跃</p>
+      <p>制备：管内 <span class="k">MCVD</span>（SiCl₄+O₂→SiO₂）、PCVD；管外 OVD、VAD；<span class="k">没有 MBE</span></p>
+      <p>窗口 0.85/1.31/1.55 μm，1.55 最低 0.2 dB/km；OH⁻ 峰 0.95/1.24/1.39；1966 高锟</p>
+      <p>G.652 标准单模（1310 零色散）；G.653 色散位移；G.655 非零色散位移</p>
     </div>
 
-    <div class="blk" data-ask="光纤怎么分类？三个窗口是多少？预制棒有哪些工艺？">
-      <h4>1b 常识与分类</h4>
-      <p>1966 高锟提出；损耗 20dB/km→0.2dB/km；窗口 0.85/1.31/1.55μm</p>
-      <p>按折射率：阶跃（SIOF）/渐变（GIOF）；按模式：单模/多模；按材料：石英/塑料/氟化物（理论最低）</p>
-      <p>预制棒工艺：MCVD、OVD、VAD、PCVD（<span class="k">没有 MBE</span>）</p>
-      <p>G.652 标准单模（1310 零色散）；G.653 色散位移（1550 零色散）；G.655 非零色散位移（1550 小色散，压 FWM）</p>
+    <div class="blk" data-ask="三次分离各是什么、依据是什么？程函方程和射线方程？两个不变量？">
+      <h4>2 第2章 三次分离与两条路线</h4>
+      <p><span class="k">三次分离</span>：①电磁分离（介质无源、线性、各向同性）→波动方程；②时空分离（单色光、时间与空间独立）→亥姆霍兹；③纵横分离（光纤沿 $z$ 向均匀且无限长）→波导场方程；再分 $\varphi$ 得贝塞尔</p>
+      <p>光线路线：缓变近似→程函 $|\nabla Q|=n^2$（等相位面法线=光线）；射线方程 $\dfrac{d}{ds}\left(n\dfrac{d\mathbf r}{ds}\right)=\nabla n$（向高折射率弯）</p>
+      <p>两不变量：$n(r)\cos\theta_z=\text{const}$（广义折射定理）、$n(r)r\dfrac{d\varphi}{dS}=\text{const}$</p>
+      <p>边界条件：切向 $E$、$H$ 连续 → 本征值方程（色散方程）→ $\beta$</p>
     </div>
 
-    <div class="blk" data-ask="g 取什么值是平方律、阶跃？子午光线最佳分布是什么、周期 P 多大？">
-      <h4>2 折射率分布与射线</h4>
-      <p>$n^2(r)=n_1^2\left[1-2\Delta\left(\dfrac{r}{a}\right)^{g}\right]$：$g=2$ 平方律，$g\to\infty$ 阶跃</p>
-      <p><span class="k">子午光线最佳：</span>双曲正割 $n(r)=n_1\,\mathrm{sech}(\alpha r)$</p>
-      <p>周期 $P=\dfrac{2\pi a}{\sqrt{2\Delta}}=\dfrac{2\pi}{\sqrt{A}}$</p>
-      <p>第一不变量 $n(r)\cos\theta_z(r)=\text{const}$（广义折射定理）</p>
-      <p>第二不变量 $n(r)\,r\,\dfrac{d\varphi}{dS}=\text{const}$</p>
-      <p>射线方程 $\dfrac{d}{ds}\left(n\dfrac{d\mathbf{r}}{ds}\right)=\nabla n$：光线向折射率大的方向弯曲</p>
-      <p><span class="k">自聚焦透镜：</span>$A=\dfrac{2\Delta}{a^2}$，$\sqrt{A}=\dfrac{\sqrt{2\Delta}}{a}$（1/mm）</p>
-      <p>$P=\dfrac{2\pi}{\sqrt{A}}$，$P/4=\dfrac{\pi}{2\sqrt{A}}$（出平行光），$P/2$ 成一点</p>
-      <p class="t">真题例：$2a=4\,\mathrm{mm}$、$\Delta=0.005$ → $\sqrt{A}=0.05\,\mathrm{mm^{-1}}$，$P/4=31.4\,\mathrm{mm}$</p>
+    <div class="blk" data-ask="子午光线与斜射光线各怎么走？内散焦面是什么？NA 与最大入射角的关系？">
+      <h4>3 第3章（一）几何光学</h4>
+      <p>子午光线：过轴，锯齿折线，端面投影是过圆心的直线</p>
+      <p>斜射光线：不过轴，螺旋折线，限制在 $r_{i0}\le r\le a$；端面投影是等长弦折线，内接圆=内散焦面 $r_{i0}$</p>
+      <p>$\mathrm{NA}=n_0\sin\theta_{\max}=\sqrt{n_1^2-n_2^2}$；空气中 $\theta_{\max}=\arcsin(\mathrm{NA})$</p>
+      <p>最大时延差 $\Delta\tau_{\max}=\dfrac{n_1L}{c}\left(\dfrac{1}{\cos\theta_c}-1\right)$；斜射光线路径更长</p>
+      <p>对应：约束光线↔导模，隧道光线↔漏模，折射光线↔辐射模</p>
     </div>
 
-    <div class="blk" data-ask="从麦克斯韦方程到波导场方程分离了哪三次？分别依据什么？">
-      <h4>3 波导场方程</h4>
-      <p>三次分离：①电磁分离（介质无源、线性、各向同性）→波动方程；②时空分离（单色光、时间与空间独立）→亥姆霍兹；③纵横分离（光纤沿 $z$ 向均匀且无限长）→波导场方程；再分 $\varphi$ 得贝塞尔</p>
-      <p>纤芯 $J_l(Ur/a)$ 有限；包层 $K_l(Wr/a)$ 衰减</p>
-      <p>纵向分量：TE：$E_z=0,H_z\neq0$；TM：$E_z\neq0,H_z=0$；HE/EH 都非零</p>
+    <div class="blk" data-ask="本征值方程怎么来？截止条件？Vc 表？LP 组成与简并？单模条件？">
+      <h4>4 第3章（二）模式与截止</h4>
+      <p>解：纤芯 $J_l(Ur/a)$、包层 $K_l(Wr/a)$；$U=a\sqrt{k_0^2n_1^2-\beta^2}$，$W=a\sqrt{\beta^2-k_0^2n_2^2}$，$V^2=U^2+W^2$</p>
+      <p><span class="k">截止</span>：$W\to0$，$U=V$；TE₀ₘ/TM₀ₘ：$J_0(V_c)=0$；LPₗₘ（$l\ge1$）：$J_{l-1}=0$；LP₀ₘ：$J_1=0$</p>
+      <p>$V_c$：0、2.405、3.832、5.136、5.520（LP₀₁/₁₁/₂₁·₀₂/₃₁/₁₂）</p>
+      <p>LP₀ₘ=HE₁ₘ；LP₁ₘ=TE₀ₘ+TM₀ₘ+HE₂ₘ；$l\ge2$：EH$_{l-1,m}$+HE$_{l+1,m}$</p>
+      <p>简并 $l=0$ 两重、$l\ge1$ 四重；亮斑径向 $m$、角向 $2l$；$p=l+2m$；$v_p=\omega/\beta$，$v_g=d\omega/d\beta$</p>
+      <p>色散曲线：竖线与曲线交点=导模数；<span class="k">单模 $V&lt;2.405$</span>（平方律 3.518）；$\lambda_c=\dfrac{2\pi a\,\mathrm{NA}}{V_c}$</p>
     </div>
 
-    <div class="blk" data-ask="截止条件怎么写？LP01 为什么只有两重简并？亮斑数怎么数？">
-      <h4>4 模式与截止</h4>
-      <p><span class="k">截止：</span>$W\to0$，$U=V$。TE$_{0m}$/TM$_{0m}$：$J_0(V_c)=0$（2.405, 5.520, 8.654）</p>
-      <p>$\mathrm{LP}_{lm}$ 截止：$J_{l-1}(U_c)=0$（$l\geq1$）；$\mathrm{LP}_{0m}$：$J_1(U_c)=0$</p>
-      <p>远离截止 $W\to\infty$：$U\to J_l(U)$ 第 $m$ 个根；$\mathrm{LP}_{lm}$ 的 $U$ 在两零点之间</p>
-      <p>$\mathrm{LP}_{lm}=\mathrm{EH}_{l-1,m}+\mathrm{HE}_{l+1,m}$；$\mathrm{LP}_{0m}=\mathrm{HE}_{1m}$；$\mathrm{LP}_{1m}$ 另含 TE$_{0m}$、TM$_{0m}$</p>
-      <p>简并：$l=0$ 两重（正交偏振）；$l\geq1$ 四重（2 偏振 × $\cos/\sin$）</p>
-      <p>亮斑：径向 $m$ 个，角向 $2l$ 个；$l=0$ 中心亮，$l\neq0$ 中心暗</p>
-      <p><span class="k">单模：</span>只传 HE$_{11}$（LP$_{01}$），$V<2.405$</p>
+    <div class="blk" data-ask="局部 NA？导模数？基模？g(r) 图怎么读？">
+      <h4>5 第4章 渐变光纤</h4>
+      <p>$\mathrm{NA}(r)=n_1\sqrt{2\Delta}\sqrt{1-(r/a)^g}$，$r=a$ 时为 0</p>
+      <p>平方律：$M\approx V^2/4$；基模 $\mathrm{LP}_{00}$；$E\propto e^{-r^2/W_0^2}$，$W_0$ 为 $1/e$ 半径</p>
+      <p>子午最优：双曲正割 $n_1\mathrm{sech}(\alpha r)$；周期 $P=\dfrac{2\pi a}{\sqrt{2\Delta}}=\dfrac{2\pi}{\sqrt A}$</p>
+      <p>$g(r)$ 图：曲线 $n^2(r)$、$n^2(r)-\bar l^2/r^2$、$n^2(a)-\bar l^2/r^2$ + 两条水平线；$g=0$ 为内外散焦面；$\bar n^2&gt;n_2^2$ 导模，中间漏模，更低辐射模</p>
     </div>
 
-    <div class="blk" data-ask="渐变光纤的局部 NA、模场、导模数？基模是什么？">
-      <h4>5 渐变光纤（第4章）</h4>
-      <p>局部 $\mathrm{NA}(r)=n_1\sqrt{2\Delta}\sqrt{1-(r/a)^g}$</p>
-      <p>平方律：$M\approx V^2/4$，基模 $\mathrm{LP}_{00}$，$E_{00}\propto e^{-r^2/W_0^2}$</p>
-      <p>模场半径 $W_0$；子午光线最佳分布为双曲正割；平方律场解为高斯×拉盖尔函数</p>
+    <div class="blk" data-ask="损耗定义？三类来源？理论最小值？三种测法？OTDR 两公式？">
+      <h4>6 第5章（一）损耗</h4>
+      <p>$\alpha=\dfrac{10}{L}\lg\dfrac{P_{\mathrm{in}}}{P_{\mathrm{out}}}$（dB/km）；$P_{\mathrm{dBm}}=10\lg\dfrac{P_{\mathrm{mW}}}{1\mathrm{mW}}$</p>
+      <p>吸收（本征紫外/红外、OH⁻）、散射（瑞利 $\propto1/\lambda^4$、米氏）、弯曲（宏弯/微弯）</p>
+      <p><span class="k">理论最小值</span>=瑞利散射+红外本征吸收；1.55 μm≈0.2 dB/km</p>
+      <p>测量：切断法、插入损耗法、背向散射法；注入要稳态（扰模器、滤模器、包层模剥除器）</p>
+      <p>OTDR：$L=\dfrac{ct}{2n_1}$；分辨率 $\Delta L=\dfrac{c\tau}{2n_1}$</p>
     </div>
 
-    <div class="blk" data-ask="损耗怎么算？理论最小值由什么构成？OTDR 怎么算距离？">
-      <h4>6 损耗（第5章）</h4>
-      <p>$\alpha=\dfrac{10}{L}\lg\dfrac{P_{\mathrm{in}}}{P_{\mathrm{out}}}$（dB/km）；$P_{\mathrm{dBm}}=10\lg\dfrac{P_{\mathrm{mW}}}{1\,\mathrm{mW}}$</p>
-      <p>组成：吸收（本征紫外/红外；OH⁻ 峰 0.95/1.24/1.39μm）、散射（瑞利 $\propto1/\lambda^4$、米氏、缺陷）、弯曲（宏弯/微弯）</p>
-      <p><span class="k">理论最小值</span>=瑞利散射+红外本征吸收；1.55μm≈0.2dB/km</p>
-      <p>测量：切断法、插入损耗法、背向散射法（OTDR）</p>
-      <p>$L=\dfrac{c\,t}{2n_1}$，分辨率 $\Delta L=\dfrac{c\,\tau}{2n_1}$</p>
+    <div class="blk" data-ask="D 的定义与单位？三种色散？1550 长波快还是慢？模场半径与截止波长？">
+      <h4>7 第5章（二）色散</h4>
+      <p>$\tau_g=\dfrac{d\beta}{d\omega}$；$D=\dfrac{1}{L}\dfrac{d\tau_g}{d\lambda}$，ps/(nm·km)；$\Delta\tau=DL\Delta\lambda$</p>
+      <p>三种：材料（$n(\lambda)$）、波导（模场分配随 $\lambda$）、模间（多模）；单模 $D=D_m+D_w$，$D_w&lt;0$</p>
+      <p>1.55 μm 反常（$D&gt;0$）<span class="k">长波慢</span>；1.3 μm 附近 $D\approx0$；零色散位移到 1.55</p>
+      <p>$W_0$：1/e 半径、万用参数；$\lambda_c$：LP₁₁ 截止，$\lambda&gt;\lambda_c$ 单模，用 2 m 光纤测</p>
+      <p>带宽 $BW\propto1/\Delta\tau$：阶跃多模 10~30MHz·km，渐变 200MHz~2.5GHz·km，单模 ~$10^3$GHz·km</p>
     </div>
 
-    <div class="blk" data-ask="D 的定义和单位？三种色散机理？1.55μm 长波快还是慢？">
-      <h4>7 色散（第5章）</h4>
-      <p>$\tau_g=\dfrac{d\beta}{d\omega}$；$D=\dfrac{1}{L}\dfrac{d\tau_g}{d\lambda}$，单位 ps/(nm·km)</p>
-      <p>$\Delta\tau=D\,L\,\Delta\lambda$；$BW\propto1/\Delta\tau$</p>
-      <p><span class="k">三种：</span>材料（$n(\lambda)$）、波导（模场分配随 $\lambda$）、模间（多模群速差）</p>
-      <p>1.55μm：材料色散反常（$D>0$），<span class="k">长波长传播慢</span>；1.3μm 附近 $D\approx0$</p>
-      <p>单模 $D=D_m+D_w$，$D_w<0$；零色散位移光纤把零点移到 1.55μm</p>
+    <div class="blk" data-ask="自聚焦透镜的 A、√A、P 是什么？P/4 与 P/2 各干什么？">
+      <h4>8 第6章（一）自聚焦透镜</h4>
+      <p>$n^2(r)=n_0^2(1-Ar^2)$ → $A=\dfrac{2\Delta}{a^2}$，$\sqrt A=\dfrac{\sqrt{2\Delta}}{a}$（1/mm，聚焦参数）</p>
+      <p>$P=\dfrac{2\pi}{\sqrt A}$；$P/4=\dfrac{\pi}{2\sqrt A}$</p>
+      <p>$P/4$ 准直（出平行光）；$P/2$ 成像于一点；0.23P 压角度、0.29P 压光斑、0.25P 准直-聚焦</p>
+      <p class="t">真题：$2a=4$mm、$\Delta=0.005$ → $\sqrt A=0.05$，$P/4=31.4$mm</p>
     </div>
 
-    <div class="blk" data-ask="耦合器插入损耗怎么算？FBG 布拉格公式？EDFA 三要素？PCF 两种导光机理？">
-      <h4>8 器件（第6/8章）</h4>
-      <p>耦合器：分光比=各输出/输出总和；$IL=-10\lg\dfrac{P_{\mathrm{out}}}{P_{\mathrm{in}}}$；附加损耗=总输出/总输入</p>
-      <p>FBG：$\lambda_B=2n_{\mathrm{eff}}\Lambda$（反射型，$\Lambda<1\,\mu\mathrm{m}$）；LPG：导模→包层模（透射型，几十~几百 μm）</p>
-      <p>隔离器/环形器：法拉第磁光效应，非互易；环形器 1→2、2→3</p>
-      <p>EDFA：掺铒光纤 + 980/1480nm 泵浦 + Er³⁺（1.53μm）；噪声 ASE</p>
-      <p>PCF：TIR-PCF（包层有效折射率低，全内反射）、PBG-PCF（空芯带隙）；无截止单模</p>
+    <div class="blk" data-ask="耦合器分光比与插入损耗？FBG 与 LPG 的区别？连接损耗有哪些？">
+      <h4>9 第6章（二）耦合器·光栅·连接</h4>
+      <p>分光比=各输出/总输出；$IL=-10\lg\dfrac{P_{\mathrm{out}}}{P_{\mathrm{in}}}$；附加损耗=总输出/总输入</p>
+      <p>X 型：$L=L_c$ 全耦合，$L=L_c/3$ 按 $\sin^2/\cos^2$ 分</p>
+      <p>FBG：$\lambda_B=2n_{\mathrm{eff}}\Lambda$，反射、窄带；LPG：透射、导模→包层模</p>
+      <p>特种：啁啾→色散补偿、取样→WDM、相移→窄带、闪耀→波矢倾斜</p>
+      <p>连接：内部（芯径/NA/折射率失配）+外部（横向/纵向/角向）+菲涅尔 4%≈0.15dB；<span class="k">透镜不改 NA</span></p>
     </div>
 
-    <div class="blk" data-ask="哪些是有源器件？纤芯和包层的场解分别是什么函数？TE/TM/HE 的 Ez、Hz 谁为零？">
-      <h4>8b 单选速记</h4>
-      <p><span class="k">有源</span>：光源（LD/LED）、探测器（PIN/APD）、光放大器（SOA/EDFA）、光纤激光器、调制器、光开关</p>
-      <p><span class="k">无源</span>：连接器、耦合器、WDM、衰减器、滤波器、隔离器、环形器、光纤光栅</p>
-      <p>纤芯：第一类贝塞尔 $J$（<span class="k">振荡</span>场）；包层：第二类修正贝塞尔 $K$（<span class="k">衰减</span>场）——不是汉克尔函数</p>
-      <p>TE：$E_z=0$；TM：$H_z=0$；HE/EH：都≠0；TEM：$E_z=H_z=0$（光纤中不存在）</p>
-      <p>色散曲线：竖线与曲线交点数=导模数；$V$ 越小模式越少；HE$_{11}$ 是唯一不截止的模</p>
+    <div class="blk" data-ask="隔离器/环形器的原理与端口？EDFA 三要素？激光器与放大器的区别？">
+      <h4>10 第6章（三）隔离器·环形器·EDFA</h4>
+      <p>法拉第磁光效应：非互易（正反两次旋转叠加不抵消）</p>
+      <p>隔离器：起偏+45°法拉第+检偏；正向通、反向断；IL≈1 dB，隔离度 40~50 dB</p>
+      <p>环形器：1→2、2→3</p>
+      <p>EDFA：掺铒光纤+980/1480 泵浦+WDM+隔离器+滤波；Er³⁺ 1.53 μm；噪声 ASE</p>
+      <p>光纤激光器=放大器+谐振腔（光栅/反射镜）；放大器没有腔</p>
     </div>
 
-    <div class="blk" data-ask="短周期/长周期/啁啾/取样光栅各是什么？自聚焦透镜怎么用？模场半径是什么？">
-      <h4>8c 补充·光栅与模场</h4>
-      <p>短周期 FBG：反射型（$\Lambda\approx0.5\,\mu\mathrm{m}$）；长周期 LPG：透射型（几十~几百 μm，导模→包层模）</p>
-      <p>闪耀 TFG：波矢与轴不平行；啁啾 LCFG：周期线性变→色散补偿；取样光栅→WDM；相移光栅→窄带滤波</p>
-      <p>自聚焦透镜：0.25P 准直；0.23P/0.29P 耦合；P/2 成像</p>
-      <p>模场半径 $W_0$：「单模光纤万用参数」；功率传输函数法取 $1/e$ 处；单模截止波长用 2m 长光纤测</p>
-      <p>带宽 $BW_{3\mathrm{dB}}$：多模 10~30MHz·km；渐变 200MHz~2.5GHz·km；单模 ~$10^3$GHz·km</p>
-    </div>
-
-    <div class="blk" data-ask="J0、J1 的前几个零点？0dBm 是多少 mW？">
-      <h4>8d 常用数值</h4>
-      <p>$J_0$ 零点：2.405，5.520，8.654，11.79，14.93</p>
-      <p>$J_1$ 零点：3.832，7.016，10.17，13.32，16.47</p>
-      <p>dBm↔mW：0→1；3→2；−3→0.5；10→10；20→100；7.5mW→8.75dBm</p>
-      <p>$n=1.5$ 时 $v=c/n=2\times10^8$ m/s</p>
-    </div>
-
-    <div class="blk" data-ask="OTDR 那道题怎么算？给 n 分布求 NA/模式数/单模半径怎么算？">
-      <h4>8e 真题数值演示（自算）</h4>
-      <p><span class="k">OTDR</span>（25-4-2）：$\tau=100\,\mathrm{ns}$ → $\Delta L=\dfrac{3\times10^8\times10^{-7}}{2\times1.5}=$ <b>10 m</b>；$L=5\,\mathrm{km}$、1mW→0.5mW → $\alpha=\dfrac{10}{5}\lg2=$ <b>0.60 dB/km</b></p>
-      <p><span class="k">NA/模式数</span>（23-4-1）：$n_1=1.51,n_2=1.45$ → $\mathrm{NA}=0.42$；$\lambda=1.31\,\mu\mathrm{m}$、$a=6\,\mu\mathrm{m}$ → $V=12.1$，$M\approx V^2/2\approx$ <b>73</b>；单模 $a<\dfrac{2.405\lambda}{2\pi\mathrm{NA}}=$ <b>1.19 μm</b></p>
-      <p><span class="k">色散补偿</span>（24-4-2）：$t=300\,\mu\mathrm{s}$ → 全长 30km；$17L_a=85L_b$ → <b>$L_a=25$km，$L_b=5$km</b></p>
-      <p><span class="k">耦合器</span>（25-4-3）：10dBm=10mW，3:1 → 7.5mW(8.75dBm)、2.5mW(3.98dBm)，$IL=0$；解复用取 $L=2L_c(1310)=$ <b>30 mm</b></p>
+    <div class="blk" data-ask="PCF 两种导光机理？无截止单模的条件？">
+      <h4>11 第8章 光子晶体光纤</h4>
+      <p>结构：空气孔阵列，$d$、$\Lambda$、占空比 $d/\Lambda$；外径 125 μm</p>
+      <p>TIR-PCF：包层有效折射率低，全内反射；PBG-PCF：空芯光子带隙</p>
+      <p>无截止单模：$d/\Lambda$ 小时 $V_{\mathrm{eff}}$ 几乎不随 $\lambda$ 增，任意波长单模</p>
+      <p>特性：高双折射、大模场、色散可调、非线性强</p>
     </div>
 
     <div class="blk alt" data-ask="合上书，7 条简答模板各说一遍要点。">
-      <h4>9 简答模板</h4>
+      <h4>附A 简答模板</h4>
       <p><span class="k">①三次分离：</span>电磁（无源线性各向同性→波动方程）；时空（单色、时空独立→亥姆霍兹）；纵横（$z$ 向均匀无限长→波导场方程）；再分 $\varphi$ 得贝塞尔</p>
-      <p><span class="k">②LP01 两重简并：</span>LP$_{01}$=两个正交偏振的 HE$_{11}$，$\beta$ 与场分布相同，只差偏振；$l\geq1$ 才有 $\cos/\sin$，故四重</p>
-      <p><span class="k">③三种色散：</span>材料—$n(\lambda)$；波导—模场分配随 $\lambda$；模间—多模群速差；单模只有前两项</p>
+      <p><span class="k">②LP01 两重简并：</span>两个正交偏振的 HE₁₁，$\beta$ 与场分布相同，只差偏振；$l\ge1$ 才有 $\cos/\sin$ → 四重</p>
+      <p><span class="k">③三种色散：</span>材料（$n(\lambda)$）、波导（功率分配随 $\lambda$）、模间（多模群速差）；单模只有前两项</p>
       <p><span class="k">④PCF 无截止单模：</span>包层有效折射率随 $\lambda$ 急变，$V_{\mathrm{eff}}$ 近似不随 $\lambda$ 增；$d/\Lambda$ 小时任意波长单模</p>
-      <p><span class="k">⑤g(r) 图：</span>曲线 $n^2(r)$、$n^2(r)-\bar l^2/r^2$；$g=0$ 的两零点=内、外散焦面；$\bar n^2>n_2^2$ 导模，中间漏模，更低辐射模</p>
-      <p><span class="k">⑥FBG/LPG：</span>FBG 反向耦合、窄带反射；LPG 同向耦合到包层模、带阻；用途：滤波、色散补偿、增益平坦、传感</p>
-      <p><span class="k">⑦贝塞尔/射线：</span>芯内取 $J$（有限），包外取 $K$（衰减），边界连续定 $\beta$；射线方程说明光线向高折射率弯曲</p>
+      <p><span class="k">⑤g(r) 图：</span>标 $a$（芯半径）、$b$（内散焦面）、$r_1\ldots r_n$（外散焦面）；约束光线两焦面间往返</p>
+      <p><span class="k">⑥FBG/LPG：</span>反向耦合窄带反射 / 同向耦合包层模带阻；滤波、色散补偿、增益平坦、传感</p>
+      <p><span class="k">⑦贝塞尔/射线：</span>纤芯 $J$（有限）、包层 $K$（衰减）、边界连续定 $\beta$；光线向高折射率弯曲</p>
     </div>
 
-    <div class="blk alt" data-ask="四类综合题各写什么步骤？设计题怎么答才拿分？">
-      <h4>10 综合题套路</h4>
-      <p><span class="k">A 截止波长/模式：</span>①算 NA、Δ；②$\lambda_c=\dfrac{2\pi a\mathrm{NA}}{V_c}$；③$V(\lambda)$ 与各 $V_c$ 比，$V>V_c$ 即存在；④按 $V_c$ 由小到大排队</p>
-      <p><span class="k">B NA/模式数/单模半径：</span>NA；$M\approx V^2/2$；令 $V=2.405$ 反解 $a$</p>
-      <p><span class="k">C OTDR：</span>$L=\dfrac{ct}{2n_1}$；$\alpha=\dfrac{10}{L}\lg\dfrac{P_{\mathrm{in}}}{P_{\mathrm{out}}}$；分辨率 $\dfrac{c\tau}{2n_1}$；曲线：前端菲涅尔峰、接头台阶、断点反射峰</p>
-      <p><span class="k">D 耦合器：</span>分光比→各口功率；$IL=-10\lg\dfrac{P_{\mathrm{out}}}{P_{\mathrm{in}}}$；$L_c$ 与 $L_c/3$ 用 $\cos^2/\sin^2$ 分配</p>
-      <p><span class="k">E 设计题：</span>画结构图→列器件→讲原理→标参数。模板：WDM=宽带光源+环形器+FBG/滤波器阵列；EDFA=泵浦+WDM+掺铒光纤+隔离器+滤波；FBG 阵列=宽谱源+环形器+可调滤波器+探测器</p>
+    <div class="blk alt" data-ask="四类综合题各写什么步骤？设计题怎么答？">
+      <h4>附B 综合题套路</h4>
+      <p><span class="k">A 截止波长/模式：</span>算 NA、Δ → $\lambda_c=\dfrac{2\pi a\mathrm{NA}}{V_c}$ → $V(\lambda)$ 与各 $V_c$ 比 → 按 $V_c$ 排先后</p>
+      <p><span class="k">B NA/模式数/单模半径：</span>NA → $M\approx V^2/2$ → 令 $V=2.405$ 反解 $a$</p>
+      <p><span class="k">C OTDR：</span>$L=\dfrac{ct}{2n_1}$；$\alpha=\dfrac{10}{L}\lg\dfrac{P_{\mathrm{in}}}{P_{\mathrm{out}}}$；分辨率 $\dfrac{c\tau}{2n_1}$；曲线：菲涅尔峰/接头台阶/断点反射</p>
+      <p><span class="k">D 耦合器：</span>分光比→各口功率；$IL=-10\lg\dfrac{P_{\mathrm{out}}}{P_{\mathrm{in}}}$；$L_c$ 与 $L_c/3$ 用 $\cos^2/\sin^2$</p>
+      <p><span class="k">E 设计题：</span>画结构→列器件→讲原理→标参数。WDM=宽带源+环形器+FBG/滤波器；EDFA=泵浦+WDM+掺铒光纤+隔离器+滤波；FBG 阵列=宽谱源+环形器+可调滤波器+探测器</p>
     </div>
 
-    <div class="blk alt" data-ask="把这些空默一遍：MCVD、包层、不变量、EDFA 四空、测量方法。">
-      <h4>11 填空速记</h4>
-      <p>产业链：原料→<b>预制棒</b>→光纤→光缆；MCVD=<b>高温化学气相沉积</b>（SiCl₄+O₂→SiO₂ 沉积管内壁）</p>
-      <p>包层：<b>降低界面折射率、把光限制在纤芯（全反射）</b>；三段：纤芯/包层/涂覆层</p>
-      <p>阶跃基模 <b>LP$_{01}$</b>；平方律基模 <b>LP$_{00}$</b>；LP$_{lm}$ 径向亮斑 <b>$m$</b>、角向 <b>$2l$</b></p>
+    <div class="blk alt" data-ask="把这些空默一遍：MCVD、包层、不变量、EDFA、测量方法。">
+      <h4>附C 填空速记</h4>
+      <p>产业链：原料→<b>预制棒</b>→光纤→光缆；MCVD=<b>高温化学气相沉积</b></p>
+      <p>包层：<b>降界面折射率、全反射限制光</b>；三段：纤芯/包层/涂覆层</p>
+      <p>阶跃基模 <b>LP₀₁</b>；平方律基模 <b>LP₀₀</b>；LPₗₘ 径向亮斑 <b>m</b>、角向 <b>2l</b></p>
       <p>保偏光纤：引入大<b>双折射</b>；结构：椭圆纤芯、<b>熊猫型</b>、蝴蝶结</p>
-      <p>EDFA：<b>掺铒光纤</b>／<b>Er³⁺</b>／<b>1550nm</b> 窗口／噪声 <b>ASE</b></p>
-      <p>光纤激光器与放大器结构区别：<b>激光器有谐振腔</b>（光栅/反射镜），放大器没有</p>
-      <p>非线性散射：<b>受激拉曼 SRS</b>、<b>受激布里渊 SBS</b>；$L_{\mathrm{eff}}=(1-e^{-\alpha L})/\alpha$</p>
-      <p>损耗测量：<b>切断法</b>、<b>插入损耗法</b>、<b>背向散射法</b>；注入：<b>稳态分布/满注入</b>（扰模器、滤模器、包层模剥除器）</p>
-      <p>第三窗口 <b>1.55μm</b>，<b>反常</b>色散区，<b>长</b>波长传播慢</p>
-      <p>单模截止波长：以 <b>2m</b> 长光纤测；$\lambda>\lambda_c$ 单模</p>
+      <p>EDFA：<b>掺铒光纤/Er³⁺/1550nm/ASE</b>；激光器与放大器区别：<b>激光器有谐振腔</b></p>
+      <p>非线性散射：<b>SRS</b>、<b>SBS</b>；<b>L_eff=(1−e^{−αL})/α</b></p>
+      <p>损耗测量：<b>切断/插入/背向散射</b>；注入：稳态/满注入</p>
+      <p>第三窗口 <b>1.55μm</b>、<b>反常</b>区、<b>长</b>波慢；单模截止波长用 <b>2m</b> 光纤测</p>
+    </div>
+
+    <div class="blk alt" data-ask="J0、J1 零点？dBm 换算？哪些是有源器件？">
+      <h4>附D 单选速记·数值</h4>
+      <p>有源：光源（LD/LED）、探测器（PIN/APD）、放大器（SOA/EDFA）、激光器、调制器、光开关</p>
+      <p>无源：连接器、耦合器、WDM、衰减器、滤波器、隔离器、环形器、光栅</p>
+      <p>纤芯：第一类贝塞尔 $J$（振荡场）；包层：第二类修正贝塞尔 $K$（衰减场）——不是汉克尔</p>
+      <p>TE：$E_z=0$；TM：$H_z=0$；HE/EH：都非零；TEM：都为零（光纤不存在）</p>
+      <p>$J_0$ 零点 2.405, 5.520, 8.654；$J_1$ 零点 3.832, 7.016, 10.17</p>
+      <p>dBm↔mW：0→1；3→2；−3→0.5；10→10；20→100；7.5mW→8.75dBm；$n=1.5$ 时 $v=2\times10^8$</p>
     </div>
 
   </div>
-  <div class="ft"><span>v1：第4章场解细节、第6章器件深入、习题原题未收；每晚更新</span><span>能不能带进考场以学校规定为准</span></div>
+  <div class="ft"><span>v2：按第1–8章重排；未含第4章场解细节、习题原题</span><span>能不能带进考场以学校规定为准</span></div>
 </div>
 
 </template>
