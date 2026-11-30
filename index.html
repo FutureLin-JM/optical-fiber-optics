@@ -1013,7 +1013,7 @@ a.btn{text-decoration:none}
  "kind": "review",
  "id": "fiber-optics-2k7q",
  "title": "光纤光学 · 全套速成（11 节 · 对齐课件）",
- "made": "2026-11-30 21:40",
+ "made": "2026-11-30 21:45",
  "exam": {
   "when": "2026-12-03 上午",
   "form": "半开卷 · 一页 A4 · 计算器",
@@ -1030,7 +1030,8 @@ a.btn{text-decoration:none}
   "2026-11-30 19:45 第2章重写：按课件流程图组织成「电磁分离→时空分离→纵横分离 + 两条路线」，波导场方程归回第2章；第3章（二）改为从解、本征值方程、截止讲起；q4（三次分离简答）归到第2章。",
   "2026-11-30 21:10 第5节 g(r) 图按课件术语重写（Ī、n̄、内/外散焦面、导模/漏模/辐射模），并把「答题卡模板」整理进去；新增 q25（25 下简答 5 原题）。",
   "2026-11-30 21:25 学生问「GeO₂ 掺杂」为何 A4 里没有：v2 重排时把第1块的掺杂那条删掉了，已补回 A4；第1节把掺杂提到 ⑦ 条开头。",
-  "2026-11-30 21:40 刷题改成先按章选，再进题目；题目顶部加了题号条，可直接跳题。"
+  "2026-11-30 21:40 刷题改成先按章选，再进题目；题目顶部加了题号条，可直接跳题。",
+  "2026-11-30 21:45 学生给出填空 8 的可能答案：E_z=A·J_m(ur/a)·e^{j(ωt−βz)}，已把三套卷这道填空改为此答案并去掉「未核」。"
  ],
  "today": [
   {
@@ -2540,20 +2541,20 @@ a.btn{text-decoration:none}
    "id": "y25-8",
    "type": "q",
    "topic": "t4",
-   "form": "填空",
    "stem": "阶跃光纤纤芯中解的基本形式可写为：$E_z(r,\\varphi,z,t)=A\\cdot$ ______ $\\cdot$ ______。",
-   "answer": "$J_l(Ur/a)$（径向贝塞尔）；$e^{-j\\beta z}$（纵向，含角向 $\\cos l\\varphi$ 与时间因子）",
+   "answer": "$J_m\\left(\\dfrac{u}{a}r\\right)$；$e^{j(\\omega t-\\beta z)}$",
    "src": {
     "from": "原题",
     "file": "25下半年光纤光学真题-1.jpg",
     "page": 1,
     "quote": "阶跃光纤纤芯中解的基本形式",
-    "checked": false
+    "checked": true
    },
    "steps": [
-    "纤芯解=贝塞尔×角向×纵向相位；具体拆法以课件 3.2 的写法为准。"
+    "纤芯解 = 贝塞尔函数 × 纵向相位因子：$J_m(ur/a)$ 管径向（$u$ 就是横向传播常数 $U$，$m$ 是角向阶数），$e^{j(\\omega t-\\beta z)}$ 管时间与轴向传播。"
    ],
-   "pitfall": "原卷两个空的拆法可能有版本差异（有的把 $\\cos l\u000barphi$ 和 $e^{-j\beta z}$ 合写），按课件写。"
+   "pitfall": "有的教材会写成 $A\\,J_m(ur/a)\\cos(m\\varphi)\\,e^{j(\\omega t-\\beta z)}$，多一个 $\\cos(m\\varphi)$；原卷若只有两个空，就按上式填。",
+   "form": "填空"
   },
   {
    "id": "y25-9",
@@ -3039,20 +3040,20 @@ a.btn{text-decoration:none}
    "id": "y24-8",
    "type": "q",
    "topic": "t4",
-   "form": "填空",
    "stem": "阶跃光纤纤芯中解的基本形式可写为：$E_z(r,\\varphi,z,t)=A\\cdot$ ______ $\\cdot$ ______。",
-   "answer": "$J_l(Ur/a)$；$e^{-j\\beta z}$（含 $\\cos l\\varphi$ 与时间因子）",
+   "answer": "$J_m\\left(\\dfrac{u}{a}r\\right)$；$e^{j(\\omega t-\\beta z)}$",
    "src": {
     "from": "原题",
     "file": "24下半年光纤光学真题-1.jpg",
     "page": 1,
     "quote": "阶跃光纤纤芯中解的基本形式",
-    "checked": false
+    "checked": true
    },
    "steps": [
-    "同 25 下填空 8。"
+    "纤芯解 = 贝塞尔函数 × 纵向相位因子：$J_m(ur/a)$ 管径向（$u$ 就是横向传播常数 $U$，$m$ 是角向阶数），$e^{j(\\omega t-\\beta z)}$ 管时间与轴向传播。"
    ],
-   "pitfall": "两空的拆法以课件 3.2 为准。"
+   "pitfall": "有的教材会写成 $A\\,J_m(ur/a)\\cos(m\\varphi)\\,e^{j(\\omega t-\\beta z)}$，多一个 $\\cos(m\\varphi)$；原卷若只有两个空，就按上式填。",
+   "form": "填空"
   },
   {
    "id": "y24-9",
@@ -3539,19 +3540,20 @@ a.btn{text-decoration:none}
    "id": "y23-9",
    "type": "q",
    "topic": "t4",
-   "form": "填空",
    "stem": "阶跃光纤纤芯中解的基本形式可写为：$E_z(r,\\varphi,z,t)=A\\cdot$ ______ $\\cdot$ ______。",
-   "answer": "$J_l(Ur/a)$；$e^{-j\\beta z}$（含 $\\cos l\\varphi$ 与时间因子）",
+   "answer": "$J_m\\left(\\dfrac{u}{a}r\\right)$；$e^{j(\\omega t-\\beta z)}$",
    "src": {
     "from": "原题",
     "file": "23下半年光纤光学真题-1(原卷).jpeg",
     "page": 1,
     "quote": "阶跃光纤纤芯中解的基本形式",
-    "checked": false
+    "checked": true
    },
    "steps": [
-    "同 25 下填空 8。"
-   ]
+    "纤芯解 = 贝塞尔函数 × 纵向相位因子：$J_m(ur/a)$ 管径向（$u$ 就是横向传播常数 $U$，$m$ 是角向阶数），$e^{j(\\omega t-\\beta z)}$ 管时间与轴向传播。"
+   ],
+   "pitfall": "有的教材会写成 $A\\,J_m(ur/a)\\cos(m\\varphi)\\,e^{j(\\omega t-\\beta z)}$，多一个 $\\cos(m\\varphi)$；原卷若只有两个空，就按上式填。",
+   "form": "填空"
   },
   {
    "id": "y23-10",
