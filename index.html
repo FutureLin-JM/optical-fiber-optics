@@ -1013,7 +1013,7 @@ a.btn{text-decoration:none}
  "kind": "review",
  "id": "fiber-optics-2k7q",
  "title": "光纤光学 · 全套速成（11 节 · 对齐课件）",
- "made": "2026-11-30 21:25",
+ "made": "2026-11-30 21:40",
  "exam": {
   "when": "2026-12-03 上午",
   "form": "半开卷 · 一页 A4 · 计算器",
@@ -1029,7 +1029,8 @@ a.btn{text-decoration:none}
   "2026-11-30 19:30 按课件 2.1 流程图修正「三次分离」：电磁分离（→波动方程）、时空分离（→亥姆霍兹）、纵横分离（→波导场方程）；原来写成 t/z/φ，漏了电磁分离。",
   "2026-11-30 19:45 第2章重写：按课件流程图组织成「电磁分离→时空分离→纵横分离 + 两条路线」，波导场方程归回第2章；第3章（二）改为从解、本征值方程、截止讲起；q4（三次分离简答）归到第2章。",
   "2026-11-30 21:10 第5节 g(r) 图按课件术语重写（Ī、n̄、内/外散焦面、导模/漏模/辐射模），并把「答题卡模板」整理进去；新增 q25（25 下简答 5 原题）。",
-  "2026-11-30 21:25 学生问「GeO₂ 掺杂」为何 A4 里没有：v2 重排时把第1块的掺杂那条删掉了，已补回 A4；第1节把掺杂提到 ⑦ 条开头。"
+  "2026-11-30 21:25 学生问「GeO₂ 掺杂」为何 A4 里没有：v2 重排时把第1块的掺杂那条删掉了，已补回 A4；第1节把掺杂提到 ⑦ 条开头。",
+  "2026-11-30 21:40 刷题改成先按章选，再进题目；题目顶部加了题号条，可直接跳题。"
  ],
  "today": [
   {
@@ -1037,7 +1038,7 @@ a.btn{text-decoration:none}
    "go": "lesson"
   },
   {
-   "text": "看完一节，做这一节的配套题（刷题里按顺序排好了）",
+   "text": "做这一节的配套题：刷题里按章选，进去后点顶部题号可跳题",
    "go": "quiz"
   },
   {
@@ -4935,13 +4936,38 @@ function buildQueue(type){
 }
 function emptyView(title, icon, head, text, btn){ return bar(title) + '<div class="empty">' + I(icon) + '<b>' + head + '</b><p>' + text + '</p>' + (btn || '<button class="btn" data-act="back" style="margin-top:16px">回首页</button>') + '</div>'; }
 function optText(o, L){ var s = String(o); var m = /^\s*([A-Ha-h])\s*[\.．、:：)）]\s*/.exec(s); return (m && m[1].toUpperCase() === L) ? s.slice(m[0].length) : s; }
+
+function quizChooser(){
+  var tops = TOPICS.filter(function(t){ return ofType('q', t.id).length; });
+  var total = ofType('q').length;
+  var h = bar(modeTitle('刷题'), '按章选');
+  h += '<div class="stage"><div class="sec"><div class="lbl">选一章开始（题按章节分好）</div><div style="display:flex;flex-direction:column;gap:8px">';
+  tops.forEach(function(t){
+    var n = ofType('q', t.id).length;
+    h += '<button class="btn" data-act="goto" data-go="quiz:' + t.id + '" style="width:100%;height:auto;min-height:44px;padding:10px 12px;white-space:normal;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:10px">'
+      + '<span style="flex:1 1 auto;min-width:0;white-space:normal;line-height:1.35">' + esc(t.name) + '</span><span class="small" style="flex:none">' + n + ' 道</span></button>';
+  });
+  h += '<button class="btn" data-act="quizall" style="width:100%;height:auto;min-height:44px;padding:10px 12px;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:10px"><span style="flex:1 1 auto">全部，按顺序</span><span class="small" style="flex:none">' + total + ' 道</span></button>';
+  h += '</div><p class="small" style="margin-top:10px">进去以后顶部有一排题号，可以直接跳到任意一题。</p></div></div>';
+  return h;
+}
+function qstrip(){
+  if (!V.queue || V.queue.length > 40) return '';
+  var s = '<div class="row" style="gap:6px;overflow-x:auto;padding:2px 0 8px">';
+  V.queue.forEach(function(id, k){
+    s += '<button class="btn sm" data-act="jump" data-i="' + k + '" style="min-width:32px;' + (k === V.pos ? 'font-weight:700;border-color:var(--accent);color:var(--accent-text)' : '') + '">' + (k + 1) + '</button>';
+  });
+  return s + '</div>';
+}
+
 VIEWS.quiz = function(){
+  if (!V.topic && !V.x.forceAll) return quizChooser();
   buildQueue('q');
   if (!V.queue.length) return V.x.only ? emptyView(modeTitle('刷题'), 'check', '都会了', '这一组的题你都标了「会」。', '<button class="btn" data-act="again" data-mode="all" style="margin-top:16px">全部再做一遍</button>') : emptyView(modeTitle('刷题'), 'quiz', '这里还没有题', '这份复习包里没放题。');
   if (V.pos >= V.queue.length) return roundEnd('刷题', '道');
   var it = cur(), mcq = Array.isArray(it.options) && it.options.length, multi = mcq && isMulti(it);
   var pick = V.x.pick, J = pick ? mcqJudge(it, pick) : null, wrong = !!(J && J.kind !== 'right'), hasSteps = it.steps && it.steps.length, sel = V.x.sel || {};
-  var h = bar(V.x.one ? '这道题' : modeTitle('刷题'), V.x.one ? '' : (V.pos + 1) + ' / ' + V.queue.length) + (V.x.one ? '' : qmeter()) + '<div class="stage"><article class="card main has-tools' + (FX.next ? ' fx-next' : '') + (V.x.ink === 'mark' ? ' inking' : '') + '">';
+  var h = bar(V.x.one ? '这道题' : modeTitle('刷题'), V.x.one ? '' : (V.pos + 1) + ' / ' + V.queue.length) + (V.x.one ? '' : qstrip()) + (V.x.one ? '' : qmeter()) + '<div class="stage"><article class="card main has-tools' + (FX.next ? ' fx-next' : '') + (V.x.ink === 'mark' ? ' inking' : '') + '">';
   h += cardTools();
   h += '<div class="meta">' + chip(topicName(it.topic), 'tp') + chip(it.form) + (multi && !/多选|不定项/.test(String(it.form || '')) ? '<span class="chip multi">多选</span>' : '') + srcChip(it.src) + revChip(it.id) + '</div>';
   h += '<div class="stem">' + body(it, 'stem') + '</div>';
@@ -7999,6 +8025,8 @@ document.addEventListener('click', safely(function(e){
     go(EMPTY && !DEMO ? 'welcome' : 'home', null, 'back'); return;
   }
   if (a === 'nav'){ go(el.getAttribute('data-to'), el.getAttribute('data-topic')); return; }
+  if (a === 'quizall'){ V.x.forceAll = true; go('quiz'); return; }
+  if (a === 'jump'){ V.pos = parseInt(el.getAttribute('data-i'), 10) || 0; V.x.pick = null; V.x.showOpts = false; V.x.sel = {}; V.x.cur = null; paint(null); return; }
   if (a === 'goto'){ var g = (el.getAttribute('data-go') || '').split(':'); if (g[0] === 'open'){ openExtra(g[1]); return; } go(g[0], g[1]); return; }
   if (a === 'inkmark'){ V.x.ink = V.x.ink === 'mark' ? null : 'mark'; if (V.x.ink) toast(I('pencil') + '在题上画：圈、划、写都行 · 笔迹只留在这一轮，不保存'); paint(null); return; }
   if (a === 'inkdone'){ V.x.ink = null; paint(null); return; }
